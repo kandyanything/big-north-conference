@@ -1768,15 +1768,6 @@ SUMMARY:Eastside High School vs Passaic County Technical Institute (Varsi
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7515089@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261009T161500
-DTEND;TZID=America/New_York:20261009T181500
-SUMMARY:Passaic County Technical Institute vs West Orange High School (Va
- rsity Girls Girls Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2794:7678603@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261009T161500
@@ -1784,6 +1775,15 @@ DTEND;TZID=America/New_York:20261009T181500
 SUMMARY:Passaic County Technical Institute at West Milford High School (V
  arsity Girls Field Hockey)
 DESCRIPTION:Varsity Girls Field Hockey - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2794:7515089@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261009T161500
+DTEND;TZID=America/New_York:20261009T181500
+SUMMARY:Passaic County Technical Institute vs West Orange High School (Va
+ rsity Girls Girls Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2794:7658908@big-north-conference
@@ -3280,7 +3280,7 @@ SUMMARY:Passaic County Technical Institute vs Ramapo High School (Varsity
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 7:20 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7802685@big-north-conference
+UID:ds:2794:7515686@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270103T153000
 DTEND;TZID=America/New_York:20270103T173000
@@ -3388,7 +3388,7 @@ SUMMARY:Passaic County Technical Institute vs Ridgewood High School (Vars
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7802852@big-north-conference
+UID:ds:2794:7530162@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T200000
@@ -3397,7 +3397,7 @@ SUMMARY:Passaic County Technical Institute vs Ridgewood High School (Juni
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7710199@big-north-conference
+UID:ds:2794:7802875@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T153000
 DTEND;TZID=America/New_York:20270107T173000
@@ -3559,7 +3559,7 @@ SUMMARY:Dumont High School vs Passaic County Technical Institute (Junior
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2793:7556193@big-north-conference
+UID:ds:2793:7803090@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T120000
 DTEND;TZID=America/New_York:20270109T140000
@@ -3649,22 +3649,13 @@ SUMMARY:Passaic County Technical Institute at River Dell Regional High Sc
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7491398@big-north-conference
+UID:ds:2794:7803164@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T173000
 DTEND;TZID=America/New_York:20270111T193000
 SUMMARY:Passaic County Technical Institute vs Pequannock Township High Sc
  hool (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2794:7803227@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T163000
-DTEND;TZID=America/New_York:20270112T183000
-SUMMARY:Passaic County Technical Institute at Passaic High School (Boys (
- 9) Basketball)
-DESCRIPTION:Boys (9) Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2794:7530110@big-north-conference
@@ -3683,6 +3674,15 @@ DTEND;TZID=America/New_York:20270112T183000
 SUMMARY:Passaic County Technical Institute at Passaic High School (Varsit
  y Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2794:7754008@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T163000
+DTEND;TZID=America/New_York:20270112T183000
+SUMMARY:Passaic County Technical Institute at Passaic High School (Boys (
+ 9) Basketball)
+DESCRIPTION:Boys (9) Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2795:7754008@big-north-conference
@@ -3748,7 +3748,7 @@ SUMMARY:Clifton High School vs Passaic County Technical Institute (Varsit
 DESCRIPTION:Varsity Girls Girls Wrestling - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7803310@big-north-conference
+UID:ds:2794:7530168@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T180000
 DTEND;TZID=America/New_York:20270113T200000
@@ -3766,15 +3766,6 @@ SUMMARY:Clifton High School at Passaic County Technical Institute (Varsit
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2604:7530051@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T161500
-DTEND;TZID=America/New_York:20270114T181500
-SUMMARY:Eastside High School at Passaic County Technical Institute (Boys 
- (9) Basketball)
-DESCRIPTION:Boys (9) Basketball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2604:7530050@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T161500
@@ -3782,6 +3773,15 @@ DTEND;TZID=America/New_York:20270114T181500
 SUMMARY:Eastside High School at Passaic County Technical Institute (Varsi
  ty Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2604:7530051@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T161500
+DTEND;TZID=America/New_York:20270114T181500
+SUMMARY:Eastside High School at Passaic County Technical Institute (Boys 
+ (9) Basketball)
+DESCRIPTION:Boys (9) Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2604:7803421@big-north-conference
@@ -4045,7 +4045,7 @@ SUMMARY:Passaic County Technical Institute at Academy of the Holy Angels
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2689:7803755@big-north-conference
+UID:ds:2689:7640199@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T161500
 DTEND;TZID=America/New_York:20270120T181500
@@ -4090,7 +4090,7 @@ SUMMARY:Fair Lawn High School at Passaic County Technical Institute (Vars
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2613:7531029@big-north-conference
+UID:ds:2613:7803808@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T160000
 DTEND;TZID=America/New_York:20270121T180000
@@ -4099,7 +4099,7 @@ SUMMARY:Fair Lawn High School at Passaic County Technical Institute (Fres
 DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2613:7803831@big-north-conference
+UID:ds:2613:7647605@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T161500
 DTEND;TZID=America/New_York:20270121T181500
@@ -4252,7 +4252,7 @@ SUMMARY:Passaic County Technical Institute vs Hackensack High School (Boy
 DESCRIPTION:Boys (9) Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7804108@big-north-conference
+UID:ds:2794:7657540@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T170000
 DTEND;TZID=America/New_York:20270126T190000
@@ -4270,7 +4270,7 @@ SUMMARY:Hackensack High School vs Passaic County Technical Institute (Jun
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2633:7530070@big-north-conference
+UID:ds:2633:7804137@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T174500
 DTEND;TZID=America/New_York:20270126T194500
@@ -4288,7 +4288,7 @@ SUMMARY:Passaic County Technical Institute vs Cranford High School (Varsi
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7804182@big-north-conference
+UID:ds:2794:7647435@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T170000
 DTEND;TZID=America/New_York:20270127T190000
@@ -4342,7 +4342,7 @@ SUMMARY:Indian Hills High School at Passaic County Technical Institute (V
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7640202@big-north-conference
+UID:ds:2794:7804276@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T161500
 DTEND;TZID=America/New_York:20270129T181500
