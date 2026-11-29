@@ -419,15 +419,6 @@ SUMMARY:Northern Highlands Regional High School vs Wayne Hills High Schoo
 DESCRIPTION:Junior Varsity Boys Football - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7510685@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260908T161500
-DTEND;TZID=America/New_York:20260908T181500
-SUMMARY:Indian Hills High School vs Wayne Hills High School (Junior Varsi
- ty Girls Girls Tennis)
-DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2670:7496253@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T161500
@@ -435,6 +426,15 @@ DTEND;TZID=America/New_York:20260908T181500
 SUMMARY:Indian Hills High School at Wayne Hills High School (Varsity Girl
  s Girls Tennis)
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7510685@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260908T161500
+DTEND;TZID=America/New_York:20260908T181500
+SUMMARY:Indian Hills High School vs Wayne Hills High School (Junior Varsi
+ ty Girls Girls Tennis)
+DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2689:7516581@big-north-conference
@@ -1202,13 +1202,13 @@ SUMMARY:John F. Kennedy High School at Wayne Hills High School (Junior Va
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43369:7519221@big-north-conference
+UID:ds:2925:7519221@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261001T170000
 DTEND;TZID=America/New_York:20261001T190000
-SUMMARY:Academy of the Holy Angels at Wayne Hills High School (Varsity Gi
+SUMMARY:Wayne Hills High School vs Academy of the Holy Angels (Varsity Gi
  rls Gymnastics)
-DESCRIPTION:Varsity Girls Gymnastics - Away - 5:00 PM
+DESCRIPTION:Varsity Girls Gymnastics - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2925:7495923@big-north-conference
@@ -1812,15 +1812,6 @@ DTEND;TZID=America/New_York:20261020T181500
 SUMMARY:Passaic Valley High School at Wayne Hills High School (Freshman G
  irls Girls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:43369:7519288@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261020T170000
-DTEND;TZID=America/New_York:20261020T190000
-SUMMARY:Academy of the Holy Angels at Wayne Hills High School (Varsity Gi
- rls Gymnastics)
-DESCRIPTION:Varsity Girls Gymnastics - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2670:7519288@big-north-conference
@@ -2433,6 +2424,15 @@ DTEND;TZID=America/New_York:20261207T180000
 SUMMARY:Wayne Hills High School at West Milford High School (Varsity Boys
   Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2931:7801617@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261207T160000
+DTEND;TZID=America/New_York:20261207T180000
+SUMMARY:West Milford High School vs Wayne Hills High School (Varsity Coed
+  Coed Bowling)
+DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2794:7801638@big-north-conference
@@ -3263,7 +3263,7 @@ SUMMARY:Wayne Hills High School vs Wayne Valley High School (Varsity Girl
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7696593@big-north-conference
+UID:ds:2670:7803013@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T161500
 DTEND;TZID=America/New_York:20270108T181500
@@ -3711,7 +3711,7 @@ SUMMARY:Indian Hills High School vs Wayne Hills High School (Junior Varsi
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7803792@big-north-conference
+UID:ds:2670:7648093@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T203000
@@ -3891,6 +3891,15 @@ SUMMARY:Wayne Hills High School at Montclair High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2931:7804092@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270126T161500
+DTEND;TZID=America/New_York:20270126T181500
+SUMMARY:West Milford High School at Wayne Hills High School (Varsity Coed
+  Coed Bowling)
+DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2822:7627353@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
@@ -3927,6 +3936,15 @@ SUMMARY:Wayne Hills High School vs West Milford High School (Junior Varsi
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2931:7648469@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270127T170000
+DTEND;TZID=America/New_York:20270127T190000
+SUMMARY:West Milford High School at Wayne Hills High School (Junior Varsi
+ ty Coed Coed Wrestling)
+DESCRIPTION:Junior Varsity Coed Coed Wrestling - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2925:7648126@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T180000
@@ -3934,6 +3952,15 @@ DTEND;TZID=America/New_York:20270127T200000
 SUMMARY:Wayne Hills High School vs West Milford High School (Varsity Boys
   Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2931:7804200@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270127T180000
+DTEND;TZID=America/New_York:20270127T200000
+SUMMARY:West Milford High School at Wayne Hills High School (Varsity Coed
+  Coed Wrestling)
+DESCRIPTION:Varsity Coed Coed Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2925:7651818@big-north-conference
@@ -3954,7 +3981,7 @@ SUMMARY:DePaul Catholic High School at Wayne Hills High School (Varsity G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2585:7517068@big-north-conference
+UID:ds:2585:7804257@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T173000
 DTEND;TZID=America/New_York:20270128T193000
@@ -4125,15 +4152,6 @@ SUMMARY:Hackensack High School vs Wayne Hills High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43369:7644850@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270203T161500
-DTEND;TZID=America/New_York:20270203T181500
-SUMMARY:Academy of the Holy Angels at Wayne Hills High School (Varsity Gi
- rls Girls Fencing)
-DESCRIPTION:Varsity Girls Girls Fencing - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2592:7690713@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270203T161500
@@ -4150,6 +4168,15 @@ DTEND;TZID=America/New_York:20270203T181500
 SUMMARY:Hackensack High School vs Wayne Hills High School (Varsity Girls 
  Girls Bowling)
 DESCRIPTION:Varsity Girls Girls Bowling - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2925:7644850@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270203T161500
+DTEND;TZID=America/New_York:20270203T181500
+SUMMARY:Wayne Hills High School vs Academy of the Holy Angels (Varsity Gi
+ rls Girls Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2925:7819655@big-north-conference
@@ -4854,13 +4881,13 @@ SUMMARY:River Dell Regional High School at Wayne Hills High School (Fresh
 DESCRIPTION:Freshman Boys Baseball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43369:7779702@big-north-conference
+UID:ds:2925:7779702@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270427T161500
 DTEND;TZID=America/New_York:20270427T181500
-SUMMARY:Academy of the Holy Angels vs Wayne Hills High School (Varsity Gi
+SUMMARY:Wayne Hills High School at Academy of the Holy Angels (Varsity Gi
  rls Girls Lacrosse)
-DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2788:7514436@big-north-conference
