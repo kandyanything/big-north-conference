@@ -1242,15 +1242,6 @@ SUMMARY:Bergenfield High School vs Passaic High School (Middle School Gir
 DESCRIPTION:Middle School Girls Girls Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2574:7545844@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261008T163000
-DTEND;TZID=America/New_York:20261008T183000
-SUMMARY:Clifton High School vs Passaic High School (Junior Varsity Boys B
- oys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2574:7545816@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T163000
@@ -1276,6 +1267,15 @@ DTEND;TZID=America/New_York:20261008T183000
 SUMMARY:Clifton High School vs Passaic High School (Freshman Boys Boys So
  ccer)
 DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2574:7545844@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261008T163000
+DTEND;TZID=America/New_York:20261008T183000
+SUMMARY:Clifton High School vs Passaic High School (Junior Varsity Boys B
+ oys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2604:7545639@big-north-conference
@@ -1960,6 +1960,15 @@ SUMMARY:Passaic High School vs Wayne Hills High School (Varsity Coed Coed
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2925:7801588@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261205T110000
+DTEND;TZID=America/New_York:20261205T130000
+SUMMARY:Wayne Hills High School at Passaic High School (Varsity Girls Gir
+ ls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2925:7693655@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261205T110000
@@ -1967,15 +1976,6 @@ DTEND;TZID=America/New_York:20261205T130000
 SUMMARY:Wayne Hills High School at Passaic High School (Varsity Boys Boys
   Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2925:7720897@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261205T110000
-DTEND;TZID=America/New_York:20261205T130000
-SUMMARY:Wayne Hills High School at Passaic High School (Varsity Girls Gir
- ls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2592:7801616@big-north-conference
@@ -2576,7 +2576,7 @@ SUMMARY:Eastside High School at Passaic High School (Varsity Boys Boys Ba
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2604:7753986@big-north-conference
+UID:ds:2604:7802804@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T174500
 DTEND;TZID=America/New_York:20270105T194500
@@ -2657,15 +2657,6 @@ SUMMARY:John F. Kennedy High School vs Passaic High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7803017@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270108T161500
-DTEND;TZID=America/New_York:20270108T181500
-SUMMARY:Passaic High School vs Clifton High School (Middle School Girls G
- irls Basketball)
-DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2795:7803016@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T161500
@@ -2673,6 +2664,15 @@ DTEND;TZID=America/New_York:20270108T181500
 SUMMARY:Passaic High School at Clifton High School (Middle School Boys Bo
  ys Basketball)
 DESCRIPTION:Middle School Boys Boys Basketball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2795:7803017@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T161500
+DTEND;TZID=America/New_York:20270108T181500
+SUMMARY:Passaic High School vs Clifton High School (Middle School Girls G
+ irls Basketball)
+DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2795:7803021@big-north-conference
@@ -2711,7 +2711,7 @@ SUMMARY:Passaic High School at KIPP Newark Lab High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7763871@big-north-conference
+UID:ds:2795:7803199@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T160000
 DTEND;TZID=America/New_York:20270112T180000
@@ -2747,7 +2747,7 @@ SUMMARY:Passaic County Technical Institute at Passaic High School (Boys (
 DESCRIPTION:Boys (9) Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7754008@big-north-conference
+UID:ds:2795:7803227@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T163000
 DTEND;TZID=America/New_York:20270112T183000
@@ -3247,7 +3247,7 @@ SUMMARY:Eastside High School at Passaic High School (Varsity Boys Boys Wr
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7804325@big-north-conference
+UID:ds:2795:7755587@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T170000
 DTEND;TZID=America/New_York:20270130T190000
