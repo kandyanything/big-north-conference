@@ -1452,15 +1452,6 @@ SUMMARY:Indian Hills High School vs West Milford High School (Junior Vars
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7511861@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261008T161500
-DTEND;TZID=America/New_York:20261008T181500
-SUMMARY:Indian Hills High School vs West Milford High School (Varsity Boy
- s Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2670:7510824@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T161500
@@ -1477,6 +1468,15 @@ DTEND;TZID=America/New_York:20261008T181500
 SUMMARY:Indian Hills High School vs Essex County (Varsity Girls Girls Vol
  leyball)
 DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7511861@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261008T161500
+DTEND;TZID=America/New_York:20261008T181500
+SUMMARY:Indian Hills High School vs West Milford High School (Varsity Boy
+ s Boys Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2670:7451232@big-north-conference
@@ -2152,21 +2152,21 @@ SUMMARY:Indian Hills High School at West Milford High School (Junior Vars
 DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7723218@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261030T190000
-DTEND;TZID=America/New_York:20261030T210000
-SUMMARY:Indian Hills High School at Waldwick High School (Varsity Boys Fo
- otball)
-DESCRIPTION:Varsity Boys Football - Away - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2670:7736613@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261030T190000
 DTEND;TZID=America/New_York:20261030T210000
 SUMMARY:Indian Hills High School at Midland Park High School (Varsity Boy
  s Football)
+DESCRIPTION:Varsity Boys Football - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7723218@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261030T190000
+DTEND;TZID=America/New_York:20261030T210000
+SUMMARY:Indian Hills High School at Waldwick High School (Varsity Boys Fo
+ otball)
 DESCRIPTION:Varsity Boys Football - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2268,7 +2268,7 @@ SUMMARY:Indian Hills High School at Northern Valley Regional High (Varsit
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2771:7735128@big-north-conference
+UID:ds:2771:7801520@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261201T194500
 DTEND;TZID=America/New_York:20261201T214500
@@ -2475,7 +2475,7 @@ SUMMARY:Indian Hills High School at Teaneck High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 8:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7801874@big-north-conference
+UID:ds:2670:7801876@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T080000
 DTEND;TZID=America/New_York:20261212T100000
@@ -2484,7 +2484,7 @@ SUMMARY:Indian Hills High School at Teaneck High School (Varsity Girls Gi
 DESCRIPTION:Varsity Girls Girls Fencing - Away - 8:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7674520@big-north-conference
+UID:ds:2670:7801891@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T120000
@@ -2502,7 +2502,7 @@ SUMMARY:Indian Hills High School vs Wallkill Valley Regional High School
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7674526@big-north-conference
+UID:ds:2670:7801916@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T130000
 DTEND;TZID=America/New_York:20261212T150000
@@ -2556,7 +2556,7 @@ SUMMARY:Indian Hills High School at Pascack Hills High School (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7554403@big-north-conference
+UID:ds:2670:7801971@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T161500
 DTEND;TZID=America/New_York:20261214T181500
@@ -2565,7 +2565,7 @@ SUMMARY:Indian Hills High School at Pascack Valley High School (Junior Va
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7801997@big-north-conference
+UID:ds:2670:7735244@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T190000
 DTEND;TZID=America/New_York:20261214T210000
@@ -2691,15 +2691,6 @@ SUMMARY:Indian Hills High School at Mahwah High School (Freshman Boys Boy
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7802237@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261218T181500
-DTEND;TZID=America/New_York:20261218T201500
-SUMMARY:Indian Hills High School vs Ramapo High School (Varsity Boys Boys
-  Fencing)
-DESCRIPTION:Varsity Boys Boys Fencing - Home - 6:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2670:7654732@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T181500
@@ -2707,6 +2698,15 @@ DTEND;TZID=America/New_York:20261218T201500
 SUMMARY:Indian Hills High School vs Ramapo High School (Varsity Girls Gir
  ls Fencing)
 DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7802237@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T181500
+DTEND;TZID=America/New_York:20261218T201500
+SUMMARY:Indian Hills High School vs Ramapo High School (Varsity Boys Boys
+  Fencing)
+DESCRIPTION:Varsity Boys Boys Fencing - Home - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2670:7734350@big-north-conference
@@ -2736,7 +2736,7 @@ SUMMARY:Indian Hills High School at Ramsey High School (Junior Varsity Gi
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7441113@big-north-conference
+UID:ds:2670:7802274@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T120000
@@ -2754,7 +2754,7 @@ SUMMARY:Indian Hills High School at Ramsey High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7440806@big-north-conference
+UID:ds:2670:7802303@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T113000
 DTEND;TZID=America/New_York:20261219T133000
@@ -2817,7 +2817,7 @@ SUMMARY:Dumont High School vs Indian Hills High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7802427@big-north-conference
+UID:ds:2670:7675043@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T160000
 DTEND;TZID=America/New_York:20261222T180000
@@ -2862,7 +2862,7 @@ SUMMARY:Northern Valley Regional HS - Demarest vs Indian Hills High Schoo
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2771:7802488@big-north-conference
+UID:ds:2771:7649039@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T193000
@@ -2889,15 +2889,6 @@ SUMMARY:Indian Hills High School at Northern Valley Regional High (Varsit
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2771:7802508@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T210000
-SUMMARY:Northern Valley Regional HS - Demarest vs Indian Hills High Schoo
- l (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2771:7648945@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T190000
@@ -2907,7 +2898,16 @@ SUMMARY:Northern Valley Regional HS - Demarest at Indian Hills High Schoo
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7661471@big-north-conference
+UID:ds:2771:7554796@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:Northern Valley Regional HS - Demarest vs Indian Hills High Schoo
+ l (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7802542@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T200000
@@ -2916,7 +2916,7 @@ SUMMARY:Indian Hills High School vs Vernon Township High School (Junior V
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7802545@big-north-conference
+UID:ds:2670:7661595@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T183000
 DTEND;TZID=America/New_York:20261223T203000
@@ -3150,7 +3150,7 @@ SUMMARY:Indian Hills High School at West Milford High School (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7803013@big-north-conference
+UID:ds:2670:7696593@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T161500
 DTEND;TZID=America/New_York:20270108T181500
@@ -3600,15 +3600,6 @@ SUMMARY:Passaic Valley High School vs Indian Hills High School (Varsity C
 DESCRIPTION:Varsity Coed Coed Fencing - Home - 3:48 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7803912@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270122T160000
-DTEND;TZID=America/New_York:20270122T180000
-SUMMARY:Indian Hills High School at Passaic Valley High School (Varsity B
- oys Boys Fencing)
-DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2670:7803915@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T160000
@@ -3616,6 +3607,15 @@ DTEND;TZID=America/New_York:20270122T180000
 SUMMARY:Indian Hills High School vs Wayne Valley High School (Varsity Coe
  d Coed Bowling)
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7803912@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270122T160000
+DTEND;TZID=America/New_York:20270122T180000
+SUMMARY:Indian Hills High School at Passaic Valley High School (Varsity B
+ oys Boys Fencing)
+DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2796:7803912@big-north-conference
@@ -3708,15 +3708,6 @@ SUMMARY:Indian Hills High School at Westwood Regional Senior High School
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7695370@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T173000
-DTEND;TZID=America/New_York:20270126T193000
-SUMMARY:Indian Hills High School at Westwood Regional Senior High School 
- (Junior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2670:7692533@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
@@ -3724,6 +3715,15 @@ DTEND;TZID=America/New_York:20270126T193000
 SUMMARY:Indian Hills High School vs Westwood Regional Senior High School 
  (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7695370@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270126T173000
+DTEND;TZID=America/New_York:20270126T193000
+SUMMARY:Indian Hills High School at Westwood Regional Senior High School 
+ (Junior Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2670:7804153@big-north-conference
@@ -3753,7 +3753,7 @@ SUMMARY:Lakeland Regional High School vs Indian Hills High School (Varsit
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7540558@big-north-conference
+UID:ds:2670:7804189@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T173000
 DTEND;TZID=America/New_York:20270127T193000
@@ -3789,7 +3789,7 @@ SUMMARY:Indian Hills High School vs Wayne Hills High School (Varsity Coed
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7804276@big-north-conference
+UID:ds:2794:7640202@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T161500
 DTEND;TZID=America/New_York:20270129T181500
@@ -4057,6 +4057,24 @@ DTEND;TZID=America/New_York:20270206T150000
 SUMMARY:Indian Hills High School at Wood-Ridge High School (Varsity Boys 
  Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7824079@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270207T201500
+DTEND;TZID=America/New_York:20270207T221500
+SUMMARY:Indian Hills High School at Northern Highlands Regional High Scho
+ ol (Junior Varsity Coed Coed Ice Hockey)
+DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 8:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7824079@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270207T201500
+DTEND;TZID=America/New_York:20270207T221500
+SUMMARY:Northern Highlands Regional High School vs Indian Hills High Scho
+ ol (Junior Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 8:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2670:7767512@big-north-conference
