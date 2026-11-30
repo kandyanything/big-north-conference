@@ -23,12 +23,39 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ds:2788:7823471@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261201T201500
+DTEND;TZID=America/New_York:20261201T221500
+SUMMARY:Paramus High School at Pascack Hills/Valley (Junior Varsity Boys 
+ Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 8:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2792:7780795@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261201T201500
 DTEND;TZID=America/New_York:20261201T221500
 SUMMARY:Pascack Hills High School at Pascack Valley High School (Junior V
  arsity Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 8:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2792:7823471@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261201T201500
+DTEND;TZID=America/New_York:20261201T221500
+SUMMARY:Pascack Hills High School at Pascack Hills/Valley (Junior Varsity
+  Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 8:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2793:7823471@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261201T201500
+DTEND;TZID=America/New_York:20261201T221500
+SUMMARY:Pascack Valley High School at Pascack Hills/Valley (Junior Varsit
+ y Boys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 8:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -39,6 +66,15 @@ DTEND;TZID=America/New_York:20261205T214500
 SUMMARY:Don Bosco Prep vs Delbarton School (Junior Varsity Boys Boys Ice 
  Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 7:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2788:7823478@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261205T213000
+DTEND;TZID=America/New_York:20261205T233000
+SUMMARY:Paramus High School vs Passaic County Technical Institute (Junior
+  Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 9:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2592:7669234@big-north-conference
@@ -93,6 +129,15 @@ DTEND;TZID=America/New_York:20261212T231500
 SUMMARY:Don Bosco Prep vs Saint Peters Prep (Junior Varsity Boys Boys Ice
   Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 9:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7823482@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T213000
+DTEND;TZID=America/New_York:20261212T233000
+SUMMARY:Northern Highlands Regional High School vs Paramus High School (J
+ unior Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 9:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2533:7801941@big-north-conference
@@ -221,6 +266,15 @@ SUMMARY:River Dell Regional High School at West Milford High School (Juni
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 9:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2788:7823503@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261220T201500
+DTEND;TZID=America/New_York:20261220T221500
+SUMMARY:Paramus High School at Fair Lawn High School (Junior Varsity Boys
+  Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 8:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2689:7787756@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T171000
@@ -237,6 +291,15 @@ DTEND;TZID=America/New_York:20261222T193000
 SUMMARY:Bergen Catholic High School at Iona Preparatory School (Junior Va
  rsity Boys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2788:7823509@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261226T213000
+DTEND;TZID=America/New_York:20261226T233000
+SUMMARY:Paramus High School vs West Essex High School (Junior Varsity Boy
+ s Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 9:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2533:7802569@big-north-conference
@@ -266,6 +329,15 @@ SUMMARY:Pascack Valley High School at River Dell Regional High School (Ju
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2788:7823517@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T161500
+DTEND;TZID=America/New_York:20270102T181500
+SUMMARY:Paramus High School vs Saint Peters Prep (Junior Varsity Boys Boy
+ s Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2592:7802774@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T163000
@@ -275,7 +347,7 @@ SUMMARY:Don Bosco Prep at Ramapo High School (Junior Varsity Boys Boys Ic
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7673581@big-north-conference
+UID:ds:2533:7802874@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T150000
 DTEND;TZID=America/New_York:20270107T170000
@@ -320,7 +392,7 @@ SUMMARY:River Dell Regional High School vs Northern Valley Old Tappan/Dem
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7803039@big-north-conference
+UID:ds:2770:7604521@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T203000
 DTEND;TZID=America/New_York:20270108T223000
@@ -338,7 +410,16 @@ SUMMARY:Don Bosco Prep vs Christian Brothers Academy (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7570065@big-north-conference
+UID:ds:2788:7823519@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T213000
+DTEND;TZID=America/New_York:20270109T233000
+SUMMARY:Paramus High School at Ridgewood High School (Junior Varsity Boys
+  Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 9:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2794:7803110@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270110T173000
 DTEND;TZID=America/New_York:20270110T193000
@@ -356,7 +437,7 @@ SUMMARY:Passaic County Technical Institute at River Dell Regional High Sc
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7803223@big-north-conference
+UID:ds:2533:7667894@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T163000
 DTEND;TZID=America/New_York:20270112T183000
@@ -372,6 +453,24 @@ DTEND;TZID=America/New_York:20270114T221500
 SUMMARY:Pascack Valley High School vs River Dell Regional High School (Ju
  nior Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 8:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2788:7823521@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270116T184500
+DTEND;TZID=America/New_York:20270116T204500
+SUMMARY:Paramus High School vs Indian Hills High School (Junior Varsity B
+ oys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 6:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2823:7823521@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270116T184500
+DTEND;TZID=America/New_York:20270116T204500
+SUMMARY:Ramsey High School at Paramus High School (Junior Varsity Boys Bo
+ ys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 6:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2533:7673590@big-north-conference
@@ -491,6 +590,15 @@ SUMMARY:Don Bosco Prep vs Seton Hall Prep School (Junior Varsity Boys Boy
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2788:7823526@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270123T200000
+DTEND;TZID=America/New_York:20270123T220000
+SUMMARY:Paramus High School vs Pequannock Township High School (Junior Va
+ rsity Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 8:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2592:7765591@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270124T200000
@@ -518,7 +626,7 @@ SUMMARY:Ramapo High School vs West Essex High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7604528@big-north-conference
+UID:ds:2770:7804191@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T173000
 DTEND;TZID=America/New_York:20270127T193000
@@ -536,7 +644,7 @@ SUMMARY:Don Bosco Prep vs Ramapo High School (Junior Varsity Boys Boys Ic
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7804226@big-north-conference
+UID:ds:2533:7673599@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T151500
 DTEND;TZID=America/New_York:20270128T171500
@@ -554,13 +662,22 @@ SUMMARY:Pascack Hills High School at Pascack Valley High School (Junior V
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7756315@big-north-conference
+UID:ds:2794:7804237@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T160000
 DTEND;TZID=America/New_York:20270128T180000
 SUMMARY:Passaic County Technical Institute at Pascack Valley High School 
  (Junior Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2788:7823545@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270130T203000
+DTEND;TZID=America/New_York:20270130T223000
+SUMMARY:Paramus High School at Passaic County Technical Institute (Junior
+  Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7778355@big-north-conference
@@ -642,6 +759,15 @@ DTEND;TZID=America/New_York:20270206T214500
 SUMMARY:Pascack Valley High School at Ridgewood High School (Junior Varsi
  ty Boys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 7:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2788:7823551@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270206T210000
+DTEND;TZID=America/New_York:20270206T230000
+SUMMARY:Paramus High School at Kinnelon High School (Junior Varsity Boys 
+ Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 9:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2792:7756328@big-north-conference
