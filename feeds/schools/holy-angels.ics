@@ -581,6 +581,24 @@ SUMMARY:Academy of the Holy Angels vs Multiple Opponents (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Cross Country - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:43369:7474541@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260921T161500
+DTEND;TZID=America/New_York:20260921T181500
+SUMMARY:Academy of the Holy Angels at Immaculate Heart Academy (Varsity G
+ irls Girls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:43369:7468386@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260921T161500
+DTEND;TZID=America/New_York:20260921T181500
+SUMMARY:Academy of the Holy Angels at Dumont High School (Varsity Girls G
+ irls Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:43369:7468473@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260921T161500
@@ -597,24 +615,6 @@ DTEND;TZID=America/New_York:20260921T181500
 SUMMARY:Academy of the Holy Angels vs Immaculate Heart Academy (Junior Va
  rsity Girls Girls Tennis)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:43369:7468386@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260921T161500
-DTEND;TZID=America/New_York:20260921T181500
-SUMMARY:Academy of the Holy Angels at Dumont High School (Varsity Girls G
- irls Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:43369:7474541@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260921T161500
-DTEND;TZID=America/New_York:20260921T181500
-SUMMARY:Academy of the Holy Angels at Immaculate Heart Academy (Varsity G
- irls Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:43369:7468434@big-north-conference
@@ -842,15 +842,6 @@ SUMMARY:Academy of the Holy Angels at Northern Valley Regional High (Juni
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43369:7440924@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260930T161500
-DTEND;TZID=America/New_York:20260930T181500
-SUMMARY:Academy of the Holy Angels vs Northern Highlands Regional High Sc
- hool (Junior Varsity Girls Girls Soccer)
-DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:43369:7474551@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T161500
@@ -858,6 +849,15 @@ DTEND;TZID=America/New_York:20260930T181500
 SUMMARY:Academy of the Holy Angels at Northern Valley Regional High (Vars
  ity Girls Girls Tennis)
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:43369:7440924@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260930T161500
+DTEND;TZID=America/New_York:20260930T181500
+SUMMARY:Academy of the Holy Angels vs Northern Highlands Regional High Sc
+ hool (Junior Varsity Girls Girls Soccer)
+DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2772:7474551@big-north-conference
@@ -1652,7 +1652,7 @@ SUMMARY:Academy of the Holy Angels vs Bergenfield High School (Junior Var
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43369:7801666@big-north-conference
+UID:ds:43369:7671540@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T154500
 DTEND;TZID=America/New_York:20261208T174500
@@ -1661,7 +1661,7 @@ SUMMARY:Academy of the Holy Angels at Bergen County Technical High School
 DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7671540@big-north-conference
+UID:ds:32754:7801666@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T154500
 DTEND;TZID=America/New_York:20261208T174500
@@ -1706,7 +1706,7 @@ SUMMARY:Academy of the Holy Angels at Montclair Kimberley Academy (Varsit
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43369:7801803@big-north-conference
+UID:ds:43369:7649568@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T174500
 DTEND;TZID=America/New_York:20261210T194500
@@ -1715,7 +1715,7 @@ SUMMARY:Academy of the Holy Angels at Montclair Kimberley Academy (Junior
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43369:7801852@big-north-conference
+UID:ds:43369:7677412@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T180000
 DTEND;TZID=America/New_York:20261211T200000
@@ -1832,7 +1832,7 @@ SUMMARY:Fort Lee High School at Academy of the Holy Angels (Varsity Coed
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43369:7476183@big-north-conference
+UID:ds:43369:7802438@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T161500
 DTEND;TZID=America/New_York:20261222T181500
@@ -1841,7 +1841,7 @@ SUMMARY:Academy of the Holy Angels vs Cliffside Park High School (Varsity
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43369:7706646@big-north-conference
+UID:ds:43369:7802497@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T174500
 DTEND;TZID=America/New_York:20261222T194500
@@ -1850,7 +1850,7 @@ SUMMARY:Academy of the Holy Angels vs Cliffside Park High School (Junior
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43369:7802599@big-north-conference
+UID:ds:43369:7649579@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T150000
 DTEND;TZID=America/New_York:20261228T170000
@@ -1985,7 +1985,7 @@ SUMMARY:Academy of the Holy Angels vs Northern Valley Regional High (Vars
 DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2771:7673749@big-north-conference
+UID:ds:2771:7803282@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T154500
 DTEND;TZID=America/New_York:20270113T174500
