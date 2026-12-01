@@ -24,7 +24,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2706:7826529@big-north-conference
+UID:ds:2706:7827894@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261220T201500
 DTEND;TZID=America/New_York:20261220T221500
@@ -42,6 +42,33 @@ SUMMARY:Paramus High School at Fair Lawn High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 8:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2770:7827897@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261227T144500
+DTEND;TZID=America/New_York:20261227T164500
+SUMMARY:Northern Highlands Regional High School vs Fair Lawn High School 
+ (Junior Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 2:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2833:7827954@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270103T201500
+DTEND;TZID=America/New_York:20270103T221500
+SUMMARY:Ridgewood High School at Fair Lawn High School (Junior Varsity Bo
+ ys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 8:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2794:7828078@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270117T210000
+DTEND;TZID=America/New_York:20270117T230000
+SUMMARY:Passaic County Technical Institute vs Fair Lawn High School (Juni
+ or Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 9:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2794:7825317@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270117T213000
@@ -49,5 +76,14 @@ DTEND;TZID=America/New_York:20270117T233000
 SUMMARY:Passaic County Technical Institute vs Fair Lawn High School (Juni
  or Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 9:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2823:7828082@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270124T191500
+DTEND;TZID=America/New_York:20270124T211500
+SUMMARY:Ramsey High School at Fair Lawn High School (Junior Varsity Boys 
+ Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 7:15 PM
 END:VEVENT
 END:VCALENDAR
