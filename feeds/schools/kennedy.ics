@@ -599,15 +599,6 @@ SUMMARY:John F. Kennedy High School vs Passaic County Technical Institute
 DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2676:7515821@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261021T161500
-DTEND;TZID=America/New_York:20261021T181500
-SUMMARY:John F. Kennedy High School at Passaic County Technical Institute
-  (Varsity Girls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2676:7532856@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261021T161500
@@ -615,6 +606,15 @@ DTEND;TZID=America/New_York:20261021T181500
 SUMMARY:John F. Kennedy High School vs Passaic County Technical Institute
   (Junior Varsity Boys Boys Soccer)
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2676:7515821@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261021T161500
+DTEND;TZID=America/New_York:20261021T181500
+SUMMARY:John F. Kennedy High School at Passaic County Technical Institute
+  (Varsity Girls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2676:7546802@big-north-conference
@@ -968,6 +968,24 @@ SUMMARY:Immaculate Heart Academy at John F. Kennedy High School (Varsity
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:10 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2931:7828498@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T103000
+DTEND;TZID=America/New_York:20261229T123000
+SUMMARY:West Milford High School vs John F. Kennedy High School (Junior V
+ arsity Coed Coed Wrestling)
+DESCRIPTION:Junior Varsity Coed Coed Wrestling - Home - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2931:7828497@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T130000
+SUMMARY:West Milford High School vs John F. Kennedy High School (Varsity 
+ Coed Coed Wrestling)
+DESCRIPTION:Varsity Coed Coed Wrestling - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2676:7576743@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261230T163500
@@ -1202,7 +1220,7 @@ SUMMARY:John F. Kennedy High School at Passaic County Technical Institute
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7647369@big-north-conference
+UID:ds:2794:7803491@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T110000
