@@ -1292,6 +1292,15 @@ SUMMARY:Mahwah High School vs River Dell Regional High School (Freshman B
 DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2706:7434356@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260922T161500
+DTEND;TZID=America/New_York:20260922T181500
+SUMMARY:Mahwah High School vs River Dell Regional High School (Varsity Bo
+ ys Boys Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2706:7434357@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260922T161500
@@ -1317,15 +1326,6 @@ DTEND;TZID=America/New_York:20260922T181500
 SUMMARY:Mahwah High School at River Dell Regional High School (Junior Var
  sity Girls Girls Soccer)
 DESCRIPTION:Junior Varsity Girls Girls Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2706:7434356@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260922T161500
-DTEND;TZID=America/New_York:20260922T181500
-SUMMARY:Mahwah High School vs River Dell Regional High School (Varsity Bo
- ys Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2772:7507635@big-north-conference
@@ -2327,15 +2327,6 @@ SUMMARY:Northern Valley Regional HS - Old Tappan vs River Dell Regional H
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2792:7446396@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261012T161500
-DTEND;TZID=America/New_York:20261012T181500
-SUMMARY:Pascack Hills High School at River Dell Regional High School (Var
- sity Girls Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2792:7446388@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T161500
@@ -2343,6 +2334,15 @@ DTEND;TZID=America/New_York:20261012T181500
 SUMMARY:Pascack Hills High School vs River Dell Regional High School (Jun
  ior Varsity Girls Girls Tennis)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2792:7446396@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261012T161500
+DTEND;TZID=America/New_York:20261012T181500
+SUMMARY:Pascack Hills High School at River Dell Regional High School (Var
+ sity Girls Girls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2834:7680041@big-north-conference
@@ -2372,13 +2372,13 @@ SUMMARY:River Dell Regional High School at West Morris Mendham High Schoo
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2834:7689043@big-north-conference
+UID:ds:2533:7689043@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261013T160000
 DTEND;TZID=America/New_York:20261013T180000
-SUMMARY:River Dell Regional High School at Bergen Catholic High School (V
+SUMMARY:Bergen Catholic High School vs River Dell Regional High School (V
  arsity Boys Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:00 PM
+DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2669:7688420@big-north-conference
@@ -3083,7 +3083,7 @@ SUMMARY:Immaculate Heart Academy vs River Dell Regional High School (Juni
 DESCRIPTION:Junior Varsity Girls Field Hockey - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2585:7513288@big-north-conference
+UID:ds:2585:7434401@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261028T190000
 DTEND;TZID=America/New_York:20261028T210000
@@ -4109,7 +4109,7 @@ SUMMARY:River Dell Regional High School at West Milford High School (Vars
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7802345@big-north-conference
+UID:ds:2931:7702680@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T190000
 DTEND;TZID=America/New_York:20261219T210000
@@ -4127,7 +4127,7 @@ SUMMARY:River Dell Regional High School at West Milford High School (Juni
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 9:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7702681@big-north-conference
+UID:ds:2931:7802347@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T210000
 DTEND;TZID=America/New_York:20261219T230000
@@ -4406,7 +4406,7 @@ SUMMARY:River Dell Regional High School at TBA NJ (Varsity Girls Girls Ba
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2834:7783662@big-north-conference
+UID:ds:2834:7783663@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T110000
@@ -4694,7 +4694,7 @@ SUMMARY:River Dell Regional High School at TBA NJ (Varsity Coed Coed Indo
 DESCRIPTION:Varsity Coed Coed Indoor Track - Away - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2534:7788323@big-north-conference
+UID:ds:2534:7788322@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T120000
@@ -4811,22 +4811,22 @@ SUMMARY:River Dell Regional High School at Ridgewood High School (Varsity
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 2:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2834:7707236@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270111T161500
-DTEND;TZID=America/New_York:20270111T181500
-SUMMARY:River Dell Regional High School at Woodcliff Middle School (Middl
- e School Girls Girls Basketball)
-DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2834:7803151@big-north-conference
+UID:ds:2834:7707208@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T161500
 DTEND;TZID=America/New_York:20270111T181500
 SUMMARY:River Dell Regional High School vs Woodcliff Middle School (Middl
  e School Boys Boys Basketball)
 DESCRIPTION:Middle School Boys Boys Basketball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2834:7803152@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T161500
+DTEND;TZID=America/New_York:20270111T181500
+SUMMARY:River Dell Regional High School at Woodcliff Middle School (Middl
+ e School Girls Girls Basketball)
+DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2794:7803159@big-north-conference
@@ -4901,22 +4901,22 @@ SUMMARY:Ramsey High School vs River Dell Regional High School (Junior Var
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7440753@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T190000
-DTEND;TZID=America/New_York:20270112T210000
-SUMMARY:Ramsey High School at River Dell Regional High School (Varsity Bo
- ys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2823:7803263@big-north-conference
+UID:ds:2823:7459248@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T210000
 SUMMARY:Ramsey High School vs River Dell Regional High School (Varsity Gi
  rls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2823:7803261@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T210000
+SUMMARY:Ramsey High School at River Dell Regional High School (Varsity Bo
+ ys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2689:7803284@big-north-conference
@@ -4946,7 +4946,7 @@ SUMMARY:River Dell Regional High School at Lakeland Regional High School
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2834:7788522@big-north-conference
+UID:ds:2834:7707210@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T161500
 DTEND;TZID=America/New_York:20270113T181500
@@ -5018,6 +5018,15 @@ SUMMARY:Mahwah High School at River Dell Regional High School (Junior Var
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2706:7593388@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T210000
+SUMMARY:Mahwah High School at River Dell Regional High School (Varsity Bo
+ ys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2706:7594042@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T190000
@@ -5025,15 +5034,6 @@ DTEND;TZID=America/New_York:20270114T210000
 SUMMARY:Mahwah High School vs River Dell Regional High School (Varsity Gi
  rls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2706:7803437@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T190000
-DTEND;TZID=America/New_York:20270114T210000
-SUMMARY:Mahwah High School at River Dell Regional High School (Varsity Bo
- ys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2793:7668190@big-north-conference
@@ -5387,7 +5387,7 @@ SUMMARY:Paramus High School at River Dell Regional High School (Freshman
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2834:7707287@big-north-conference
+UID:ds:2834:7803848@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T161500
 DTEND;TZID=America/New_York:20270121T181500
@@ -5513,7 +5513,7 @@ SUMMARY:Bergenfield High School at River Dell Regional High School (Junio
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2534:7803999@big-north-conference
+UID:ds:2534:7593239@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T130000
 DTEND;TZID=America/New_York:20270123T150000
@@ -5648,7 +5648,7 @@ SUMMARY:River Dell Regional High School at Saint Joseph Regional High Sch
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2792:7804171@big-north-conference
+UID:ds:2792:7676569@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T161500
 DTEND;TZID=America/New_York:20270127T181500
@@ -5657,7 +5657,7 @@ SUMMARY:Pascack Hills High School vs River Dell Regional High School (Var
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2834:7726448@big-north-conference
+UID:ds:2834:7804185@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T170000
 DTEND;TZID=America/New_York:20270127T190000
@@ -6548,6 +6548,24 @@ SUMMARY:River Dell Regional High School vs Park Ridge/Emerson (Junior Var
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2533:7702330@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270319T161500
+DTEND;TZID=America/New_York:20270319T181500
+SUMMARY:Bergen Catholic High School vs River Dell Regional High School (J
+ unior Varsity Boys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2533:7702334@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270319T161500
+DTEND;TZID=America/New_York:20270319T181500
+SUMMARY:Bergen Catholic High School vs River Dell Regional High School (F
+ reshman Boys Baseball)
+DESCRIPTION:Freshman Boys Baseball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2794:7636350@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270319T161500
@@ -6573,24 +6591,6 @@ DTEND;TZID=America/New_York:20270319T181500
 SUMMARY:River Dell Regional High School vs Cresskill High School (Varsity
   Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2834:7702330@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270319T161500
-DTEND;TZID=America/New_York:20270319T181500
-SUMMARY:River Dell Regional High School at Bergen Catholic High School (J
- unior Varsity Boys Baseball)
-DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2834:7702334@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270319T161500
-DTEND;TZID=America/New_York:20270319T181500
-SUMMARY:River Dell Regional High School at Bergen Catholic High School (F
- reshman Boys Baseball)
-DESCRIPTION:Freshman Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:32754:7666549@big-north-conference
@@ -8410,22 +8410,22 @@ SUMMARY:River Dell Regional High School at Kearny High School (Varsity Gi
 DESCRIPTION:Varsity Girls Softball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2834:7636285@big-north-conference
+UID:ds:2533:7636285@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270511T161500
 DTEND;TZID=America/New_York:20270511T181500
-SUMMARY:River Dell Regional High School at Bergen Catholic High School (V
+SUMMARY:Bergen Catholic High School vs River Dell Regional High School (V
  arsity Boys Boys Tennis)
-DESCRIPTION:Varsity Boys Boys Tennis - Away - 4:15 PM
+DESCRIPTION:Varsity Boys Boys Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2834:7636286@big-north-conference
+UID:ds:2533:7636286@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270511T161500
 DTEND;TZID=America/New_York:20270511T181500
-SUMMARY:River Dell Regional High School vs Bergen Catholic High School (J
+SUMMARY:Bergen Catholic High School at River Dell Regional High School (J
  unior Varsity Boys Boys Tennis)
-DESCRIPTION:Junior Varsity Boys Boys Tennis - Home - 4:15 PM
+DESCRIPTION:Junior Varsity Boys Boys Tennis - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2834:7735982@big-north-conference
@@ -8437,13 +8437,13 @@ SUMMARY:River Dell Regional High School vs Wayne Valley High School (Vars
 DESCRIPTION:Varsity Girls Flag Football - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2834:7754050@big-north-conference
+UID:ds:2533:7754050@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270512T161500
 DTEND;TZID=America/New_York:20270512T181500
-SUMMARY:River Dell Regional High School vs Bergen Catholic High School (F
+SUMMARY:Bergen Catholic High School at River Dell Regional High School (F
  reshman Boys Baseball)
-DESCRIPTION:Freshman Boys Baseball - Home - 4:15 PM
+DESCRIPTION:Freshman Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2633:7636287@big-north-conference
