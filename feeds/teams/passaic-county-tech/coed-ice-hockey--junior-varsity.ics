@@ -24,15 +24,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2931:7825026@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T210000
-DTEND;TZID=America/New_York:20261212T230000
-SUMMARY:West Milford High School at Passaic County Technical Institute (J
- unior Varsity Coed Coed Ice Hockey)
-DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 9:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2613:7828078@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270117T210000
@@ -49,5 +40,14 @@ DTEND;TZID=America/New_York:20270117T233000
 SUMMARY:Fair Lawn High School at Passaic County Technical Institute (Juni
  or Varsity Coed Coed Ice Hockey)
 DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 9:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2931:7829031@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270126T204500
+DTEND;TZID=America/New_York:20270126T224500
+SUMMARY:West Milford High School at Passaic County Technical Institute (J
+ unior Varsity Coed Coed Ice Hockey)
+DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 8:45 PM
 END:VEVENT
 END:VCALENDAR
