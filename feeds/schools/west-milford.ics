@@ -540,15 +540,6 @@ SUMMARY:West Milford High School at Morris Knolls High School (Girls (9)
 DESCRIPTION:Girls (9) Field Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7451257@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260908T161500
-DTEND;TZID=America/New_York:20260908T181500
-SUMMARY:Indian Hills High School at West Milford High School (Junior Vars
- ity Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2670:7451258@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T161500
@@ -556,6 +547,15 @@ DTEND;TZID=America/New_York:20260908T181500
 SUMMARY:Indian Hills High School at West Milford High School (Freshman Bo
  ys Boys Soccer)
 DESCRIPTION:Freshman Boys Boys Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7451257@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260908T161500
+DTEND;TZID=America/New_York:20260908T181500
+SUMMARY:Indian Hills High School at West Milford High School (Junior Vars
+ ity Boys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2670:7451256@big-north-conference
@@ -1626,15 +1626,6 @@ SUMMARY:West Milford High School vs Mount Olive High School (Varsity Girl
 DESCRIPTION:Varsity Girls Gymnastics - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7511861@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261008T161500
-DTEND;TZID=America/New_York:20261008T181500
-SUMMARY:Indian Hills High School vs West Milford High School (Varsity Boy
- s Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2670:7451232@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T161500
@@ -1660,6 +1651,15 @@ DTEND;TZID=America/New_York:20261008T181500
 SUMMARY:Indian Hills High School at West Milford High School (Junior Vars
  ity Girls Girls Soccer)
 DESCRIPTION:Junior Varsity Girls Girls Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7511861@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261008T161500
+DTEND;TZID=America/New_York:20261008T181500
+SUMMARY:Indian Hills High School vs West Milford High School (Varsity Boy
+ s Boys Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2796:7486992@big-north-conference
@@ -2704,7 +2704,7 @@ SUMMARY:Teaneck High School at West Milford High School (Varsity Girls Gi
 DESCRIPTION:Varsity Girls Girls Fencing - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2888:7701619@big-north-conference
+UID:ds:2888:7801753@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T163000
 DTEND;TZID=America/New_York:20261209T183000
@@ -2748,7 +2748,16 @@ SUMMARY:Academy of the Holy Angels vs West Milford High School (Varsity G
 DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7801811@big-north-conference
+UID:ds:2931:7677412@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T183000
+DTEND;TZID=America/New_York:20261210T203000
+SUMMARY:West Milford High School at Academy of the Holy Angels (Varsity G
+ irls Girls Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Away - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2931:7703911@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T150000
 DTEND;TZID=America/New_York:20261211T170000
@@ -2775,7 +2784,7 @@ SUMMARY:Ridgewood High School at West Milford High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7702073@big-north-conference
+UID:ds:2931:7801853@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T180000
 DTEND;TZID=America/New_York:20261211T200000
@@ -2784,7 +2793,7 @@ SUMMARY:West Milford High School vs Ridgewood High School (Varsity Coed C
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7801883@big-north-conference
+UID:ds:2931:7704984@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T110000
@@ -2793,7 +2802,7 @@ SUMMARY:West Milford High School at Dover Middle School (Varsity Coed Coe
 DESCRIPTION:Varsity Coed Coed Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7787221@big-north-conference
+UID:ds:2931:7709666@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T110000
@@ -2820,7 +2829,7 @@ SUMMARY:Passaic High School at West Milford High School (Varsity Coed Coe
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7647431@big-north-conference
+UID:ds:2931:7787278@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T130000
@@ -2856,22 +2865,22 @@ SUMMARY:Tenafly High School at West Milford High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7780956@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261213T174500
-DTEND;TZID=America/New_York:20261213T194500
-SUMMARY:West Milford High School vs Tenafly High School (Junior Varsity C
- oed Coed Ice Hockey)
-DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Home - 5:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2931:7635031@big-north-conference
+UID:ds:2931:7801934@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261213T174500
 DTEND;TZID=America/New_York:20261213T194500
 SUMMARY:West Milford High School vs Ramsey High School (Varsity Coed Coed
   Ice Hockey)
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2931:7801935@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261213T174500
+DTEND;TZID=America/New_York:20261213T194500
+SUMMARY:West Milford High School vs Tenafly High School (Junior Varsity C
+ oed Coed Ice Hockey)
+DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2771:7801944@big-north-conference
@@ -2883,7 +2892,7 @@ SUMMARY:Northern Valley Regional HS - Demarest at West Milford High Schoo
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7801944@big-north-conference
+UID:ds:2931:7753644@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T110000
 DTEND;TZID=America/New_York:20261214T130000
@@ -2928,7 +2937,7 @@ SUMMARY:Ridgewood High School vs West Milford High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7735015@big-north-conference
+UID:ds:2931:7801953@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T160000
 DTEND;TZID=America/New_York:20261214T180000
@@ -2964,7 +2973,7 @@ SUMMARY:Fair Lawn High School at West Milford High School (Varsity Coed C
 DESCRIPTION:Varsity Coed Coed Fencing - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7802053@big-north-conference
+UID:ds:2931:7701530@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T163000
 DTEND;TZID=America/New_York:20261215T183000
@@ -2973,7 +2982,7 @@ SUMMARY:West Milford High School vs Fair Lawn High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Fencing - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7770278@big-north-conference
+UID:ds:2931:7802054@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T163000
 DTEND;TZID=America/New_York:20261216T183000
@@ -2991,7 +3000,7 @@ SUMMARY:Indian Hills High School vs West Milford High School (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7802072@big-north-conference
+UID:ds:2931:7671451@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T180000
 DTEND;TZID=America/New_York:20261216T200000
@@ -3009,7 +3018,7 @@ SUMMARY:Indian Hills High School vs West Milford High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7704992@big-north-conference
+UID:ds:2931:7802078@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T203000
@@ -3018,7 +3027,7 @@ SUMMARY:West Milford High School at Indian Hills High School (Varsity Coe
 DESCRIPTION:Varsity Coed Coed Wrestling - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7802090@big-north-conference
+UID:ds:2931:7753747@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T144500
 DTEND;TZID=America/New_York:20261217T164500
@@ -3072,7 +3081,7 @@ SUMMARY:Paramus High School vs West Milford High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7787544@big-north-conference
+UID:ds:2931:7703938@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T170000
 DTEND;TZID=America/New_York:20261218T190000
@@ -3081,7 +3090,7 @@ SUMMARY:West Milford High School vs Waldwick High School (Junior Varsity
 DESCRIPTION:Junior Varsity Coed Coed Wrestling - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7704998@big-north-conference
+UID:ds:2931:7787577@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T180000
 DTEND;TZID=America/New_York:20261218T200000
@@ -3117,7 +3126,7 @@ SUMMARY:Paramus High School at West Milford High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7802246@big-north-conference
+UID:ds:2931:7515625@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T203000
 DTEND;TZID=America/New_York:20261218T223000
@@ -3126,7 +3135,7 @@ SUMMARY:West Milford High School vs Paramus/Mahwah/Lyndhurst (Varsity Coe
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Home - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7720885@big-north-conference
+UID:ds:2931:7802266@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T110000
@@ -3162,7 +3171,7 @@ SUMMARY:River Dell Regional High School at West Milford High School (Vars
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7802345@big-north-conference
+UID:ds:2931:7702680@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T190000
 DTEND;TZID=America/New_York:20261219T210000
@@ -3180,7 +3189,7 @@ SUMMARY:River Dell Regional High School at West Milford High School (Juni
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 9:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7702681@big-north-conference
+UID:ds:2931:7802347@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T210000
 DTEND;TZID=America/New_York:20261219T230000
@@ -3540,7 +3549,7 @@ SUMMARY:Ramapo High School vs West Milford High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7590402@big-north-conference
+UID:ds:2931:7802692@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270103T193000
 DTEND;TZID=America/New_York:20270103T213000
@@ -3621,7 +3630,7 @@ SUMMARY:Wayne Valley High School vs West Milford High School (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7802847@big-north-conference
+UID:ds:2931:7540539@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T193000
@@ -3639,7 +3648,7 @@ SUMMARY:Wayne Valley High School vs West Milford High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7540538@big-north-conference
+UID:ds:2931:7802861@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T203000
@@ -3648,7 +3657,7 @@ SUMMARY:West Milford High School at Wayne Valley High School (Varsity Coe
 DESCRIPTION:Varsity Coed Coed Wrestling - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7663805@big-north-conference
+UID:ds:2670:7802918@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T161500
 DTEND;TZID=America/New_York:20270107T181500
@@ -3675,7 +3684,7 @@ SUMMARY:Northern Highlands Regional High School at West Milford High Scho
 DESCRIPTION:Varsity Girls Girls Bowling - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7802920@big-north-conference
+UID:ds:2931:7667491@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T161500
 DTEND;TZID=America/New_York:20270107T181500
@@ -3693,22 +3702,13 @@ SUMMARY:Indian Hills High School at West Milford High School (Junior Vars
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7663764@big-north-conference
+UID:ds:2670:7802959@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T193000
 SUMMARY:Indian Hills High School vs West Milford High School (Junior Vars
  ity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2670:7675763@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T190000
-DTEND;TZID=America/New_York:20270107T210000
-SUMMARY:Indian Hills High School at West Milford High School (Varsity Gir
- ls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2670:7802991@big-north-conference
@@ -3718,6 +3718,15 @@ DTEND;TZID=America/New_York:20270107T210000
 SUMMARY:Indian Hills High School vs West Milford High School (Varsity Boy
  s Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7675763@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T210000
+SUMMARY:Indian Hills High School at West Milford High School (Varsity Gir
+ ls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2823:7803003@big-north-conference
@@ -3846,7 +3855,7 @@ SUMMARY:West Milford High School at Wayne Hockey (Varsity Coed Coed Ice H
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2822:7803145@big-north-conference
+UID:ds:2822:7701615@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T161500
 DTEND;TZID=America/New_York:20270111T181500
@@ -4314,7 +4323,7 @@ SUMMARY:Bergen County Technical High School at West Milford High School (
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7803763@big-north-conference
+UID:ds:2931:7659465@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T163000
 DTEND;TZID=America/New_York:20270120T183000
@@ -4413,7 +4422,7 @@ SUMMARY:Passaic High School at West Milford High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7803933@big-north-conference
+UID:ds:2931:7515702@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T180000
 DTEND;TZID=America/New_York:20270122T200000
@@ -4431,7 +4440,7 @@ SUMMARY:West Milford High School at Lyndhurst High School (Varsity Coed C
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7680872@big-north-conference
+UID:ds:32754:7803962@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T093000
 DTEND;TZID=America/New_York:20270123T113000
@@ -4584,7 +4593,7 @@ SUMMARY:West Milford High School at Wayne Hills High School (Varsity Coed
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2772:7706814@big-north-conference
+UID:ds:2772:7804135@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
@@ -4773,16 +4782,15 @@ SUMMARY:Pascack Valley High School at West Milford High School (Varsity B
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7702711@big-north-conference
+UID:ds:2931:7804290@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T200000
-SUMMARY:West Milford High School vs Park Ridge High School (Varsity Coed 
- Coed Ice Hockey)
+SUMMARY:West Milford High School vs TBD (Varsity Coed Coed Ice Hockey)
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7804291@big-north-conference
+UID:ds:2931:7705058@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T200000
@@ -4791,11 +4799,12 @@ SUMMARY:West Milford High School at Westwood Regional Senior High School
 DESCRIPTION:Varsity Coed Coed Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7804290@big-north-conference
+UID:ds:2931:7702711@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T200000
-SUMMARY:West Milford High School vs TBD (Varsity Coed Coed Ice Hockey)
+SUMMARY:West Milford High School vs Park Ridge High School (Varsity Coed 
+ Coed Ice Hockey)
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -4842,6 +4851,15 @@ DTEND;TZID=America/New_York:20270130T120000
 SUMMARY:West Milford High School at Belleville High School (Varsity Coed 
  Coed Wrestling)
 DESCRIPTION:Varsity Coed Coed Wrestling - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2931:7835088@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270130T213000
+DTEND;TZID=America/New_York:20270130T233000
+SUMMARY:West Milford High School at Ramsey High School (Junior Varsity Co
+ ed Coed Ice Hockey)
+DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 9:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2613:7598595@big-north-conference
