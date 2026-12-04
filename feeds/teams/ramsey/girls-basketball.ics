@@ -59,15 +59,6 @@ SUMMARY:Northern Valley Regional HS - Old Tappan vs Ramsey High School (J
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7472867@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T110000
-DTEND;TZID=America/New_York:20261212T130000
-SUMMARY:Ramsey High School at Northern Valley Regional High (Junior Varsi
- ty Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2823:7472866@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T110000
@@ -77,13 +68,22 @@ SUMMARY:Ramsey High School at Northern Valley Regional High (Varsity Girl
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2616:7802119@big-north-conference
+UID:ds:2823:7472867@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T130000
+SUMMARY:Ramsey High School at Northern Valley Regional High (Junior Varsi
+ ty Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2823:7445895@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T161500
 DTEND;TZID=America/New_York:20261217T181500
-SUMMARY:Fort Lee High School vs Ramsey High School (Varsity Girls Girls B
+SUMMARY:Ramsey High School at Fort Lee High School (Varsity Girls Girls B
  asketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2823:7802147@big-north-conference
@@ -95,13 +95,13 @@ SUMMARY:Ramsey High School at River Dell Regional High School (Middle Sch
 DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2616:7564314@big-north-conference
+UID:ds:2823:7564314@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T193000
-SUMMARY:Fort Lee High School vs Ramsey High School (Junior Varsity Girls 
+SUMMARY:Ramsey High School at Fort Lee High School (Junior Varsity Girls 
  Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2670:7634818@big-north-conference
@@ -122,7 +122,7 @@ SUMMARY:Indian Hills High School at Ramsey High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7738747@big-north-conference
+UID:ds:2823:7802384@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T161500
 DTEND;TZID=America/New_York:20261221T181500

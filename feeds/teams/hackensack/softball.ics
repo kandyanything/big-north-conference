@@ -23,15 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2633:7735581@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270319T161500
-DTEND;TZID=America/New_York:20270319T181500
-SUMMARY:Hackensack High School at Northern Valley Regional High (Varsity 
- Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2771:7735581@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270319T161500
@@ -39,24 +30,6 @@ DTEND;TZID=America/New_York:20270319T181500
 SUMMARY:Northern Valley Regional HS - Demarest vs Hackensack High School 
  (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2633:7646552@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270322T161500
-DTEND;TZID=America/New_York:20270322T181500
-SUMMARY:Hackensack High School vs Wallington High School (Varsity Girls S
- oftball)
-DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2633:7646565@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270322T161500
-DTEND;TZID=America/New_York:20270322T181500
-SUMMARY:Hackensack High School vs Wallington High School (Junior Varsity 
- Girls Softball)
-DESCRIPTION:Junior Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:32754:7708911@big-north-conference
@@ -77,120 +50,76 @@ SUMMARY:Bergen County Technical High School vs Hackensack High School (Ju
 DESCRIPTION:Junior Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2633:7734124@big-north-conference
+UID:ds:2822:7734124@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T161500
 DTEND;TZID=America/New_York:20270412T181500
-SUMMARY:Hackensack High School at Ramapo High School (Junior Varsity Girl
- s Softball)
-DESCRIPTION:Junior Varsity Girls Softball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2633:7739737@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270412T161500
-DTEND;TZID=America/New_York:20270412T181500
-SUMMARY:Hackensack High School vs Ramapo High School (Varsity Girls Softb
- all)
-DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2633:7568298@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270413T040000
-DTEND;TZID=America/New_York:20270413T060000
-SUMMARY:Hackensack High School at Paterson Charter School Of Science and 
- Technology (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2633:7535112@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270416T161500
-DTEND;TZID=America/New_York:20270416T181500
-SUMMARY:Hackensack High School vs Northern Highlands Regional High School
-  (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2633:7535113@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270416T161500
-DTEND;TZID=America/New_York:20270416T181500
-SUMMARY:Hackensack High School at Northern Highlands Regional High School
-  (Junior Varsity Girls Softball)
-DESCRIPTION:Junior Varsity Girls Softball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2633:7646557@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270429T161500
-DTEND;TZID=America/New_York:20270429T181500
-SUMMARY:Hackensack High School vs TBD (Junior Varsity Girls Softball)
-DESCRIPTION:Junior Varsity Girls Softball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2633:7733687@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270430T161500
-DTEND;TZID=America/New_York:20270430T181500
-SUMMARY:Hackensack High School at Ramapo High School (Varsity Girls Softb
- all)
-DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2633:7739921@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270430T161500
-DTEND;TZID=America/New_York:20270430T181500
-SUMMARY:Hackensack High School vs Ramapo High School (Junior Varsity Girl
+SUMMARY:Ramapo High School vs Hackensack High School (Junior Varsity Girl
  s Softball)
 DESCRIPTION:Junior Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2633:7782516@big-north-conference
+UID:ds:2822:7739737@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270501T100000
-DTEND;TZID=America/New_York:20270501T120000
-SUMMARY:Hackensack High School at Wallington High School (Varsity Girls S
- oftball)
-DESCRIPTION:Varsity Girls Softball - Away - 10:00 AM
+DTSTART;TZID=America/New_York:20270412T161500
+DTEND;TZID=America/New_York:20270412T181500
+SUMMARY:Ramapo High School at Hackensack High School (Varsity Girls Softb
+ all)
+DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2633:7782519@big-north-conference
+UID:ds:2770:7535112@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270501T100000
-DTEND;TZID=America/New_York:20270501T120000
-SUMMARY:Hackensack High School at Wallington High School (Junior Varsity 
- Girls Softball)
-DESCRIPTION:Junior Varsity Girls Softball - Away - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2633:7535163@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270505T161500
-DTEND;TZID=America/New_York:20270505T181500
-SUMMARY:Hackensack High School at Northern Highlands Regional High School
+DTSTART;TZID=America/New_York:20270416T161500
+DTEND;TZID=America/New_York:20270416T181500
+SUMMARY:Northern Highlands Regional High School at Hackensack High School
   (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2633:7535164@big-north-conference
+UID:ds:2770:7535113@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270505T161500
-DTEND;TZID=America/New_York:20270505T181500
-SUMMARY:Hackensack High School vs Northern Highlands Regional High School
+DTSTART;TZID=America/New_York:20270416T161500
+DTEND;TZID=America/New_York:20270416T181500
+SUMMARY:Northern Highlands Regional High School vs Hackensack High School
   (Junior Varsity Girls Softball)
 DESCRIPTION:Junior Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2633:7742435@big-north-conference
+UID:ds:2822:7733687@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270512T161500
-DTEND;TZID=America/New_York:20270512T181500
-SUMMARY:Hackensack High School vs Saddle Brook High School (Varsity Girls
-  Softball)
+DTSTART;TZID=America/New_York:20270430T161500
+DTEND;TZID=America/New_York:20270430T181500
+SUMMARY:Ramapo High School vs Hackensack High School (Varsity Girls Softb
+ all)
 DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2822:7739921@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270430T161500
+DTEND;TZID=America/New_York:20270430T181500
+SUMMARY:Ramapo High School at Hackensack High School (Junior Varsity Girl
+ s Softball)
+DESCRIPTION:Junior Varsity Girls Softball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7535163@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T161500
+DTEND;TZID=America/New_York:20270505T181500
+SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+  (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7535164@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T161500
+DTEND;TZID=America/New_York:20270505T181500
+SUMMARY:Northern Highlands Regional High School at Hackensack High School
+  (Junior Varsity Girls Softball)
+DESCRIPTION:Junior Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:43369:7779800@big-north-conference
