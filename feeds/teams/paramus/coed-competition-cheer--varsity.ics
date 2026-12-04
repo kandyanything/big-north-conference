@@ -24,6 +24,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ds:2788:7842088@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Paramus High School at TBA NJ (Varsity Coed Coed Competition Chee
+ r)
+DESCRIPTION:Varsity Coed Coed Competition Cheer - Away
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2788:7759952@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270201T180000
@@ -31,5 +40,32 @@ DTEND;TZID=America/New_York:20270201T200000
 SUMMARY:Paramus High School vs Northern Highlands Regional High School (V
  arsity Coed Coed Competition Cheer)
 DESCRIPTION:Varsity Coed Coed Competition Cheer - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2788:7842104@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Paramus High School at TBA NJ (Varsity Coed Coed Competition Chee
+ r)
+DESCRIPTION:Varsity Coed Coed Competition Cheer - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2788:7842107@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Paramus High School at TBA NJ (Varsity Coed Coed Competition Chee
+ r)
+DESCRIPTION:Varsity Coed Coed Competition Cheer - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2788:7842097@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Paramus High School at TBA NJ (Varsity Coed Coed Competition Chee
+ r)
+DESCRIPTION:Varsity Coed Coed Competition Cheer - Away
 END:VEVENT
 END:VCALENDAR
