@@ -24,31 +24,49 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2823:7564314@big-north-conference
+UID:ds:2616:7787037@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T174500
+DTEND;TZID=America/New_York:20261208T194500
+SUMMARY:Fort Lee High School at Park Ridge High School (Junior Varsity Gi
+ rls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2616:7801769@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T180000
+DTEND;TZID=America/New_York:20261209T200000
+SUMMARY:Fort Lee High School vs Memorial High School (Junior Varsity Girl
+ s Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2616:7564314@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T193000
-SUMMARY:Ramsey High School at Fort Lee High School (Junior Varsity Girls 
+SUMMARY:Fort Lee High School vs Ramsey High School (Junior Varsity Girls 
  Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2706:7564323@big-north-conference
+UID:ds:2616:7802272@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T093000
 DTEND;TZID=America/New_York:20261219T113000
-SUMMARY:Mahwah High School vs Fort Lee High School (Junior Varsity Girls 
+SUMMARY:Fort Lee High School at Mahwah High School (Junior Varsity Girls 
  Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 9:30 AM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2792:7802472@big-north-conference
+UID:ds:2616:7512601@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T193000
-SUMMARY:Pascack Hills High School vs Fort Lee High School (Junior Varsity
+SUMMARY:Fort Lee High School at Pascack Hills High School (Junior Varsity
   Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2534:7546524@big-north-conference
@@ -60,6 +78,15 @@ SUMMARY:Bergenfield High School at Fort Lee High School (Junior Varsity G
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2616:7647285@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T180000
+DTEND;TZID=America/New_York:20270108T200000
+SUMMARY:Fort Lee High School at Hoboken High School (Junior Varsity Girls
+  Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2595:7803254@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T173000
@@ -69,13 +96,13 @@ SUMMARY:Dumont High School at Fort Lee High School (Junior Varsity Girls
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2832:7479442@big-north-conference
+UID:ds:2616:7479442@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T174500
 DTEND;TZID=America/New_York:20270114T194500
-SUMMARY:Ridgefield Park High School at Fort Lee High School (Junior Varsi
+SUMMARY:Fort Lee High School vs Ridgefield Park High School (Junior Varsi
  ty Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:45 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2573:7476188@big-north-conference
@@ -87,22 +114,22 @@ SUMMARY:Cliffside Park High School vs Fort Lee High School (Junior Varsit
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2787:7803703@big-north-conference
+UID:ds:2616:7683802@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T173000
 DTEND;TZID=America/New_York:20270119T193000
-SUMMARY:Paramus Catholic High School vs Fort Lee High School (Junior Vars
+SUMMARY:Fort Lee High School at Paramus Catholic High School (Junior Vars
  ity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2793:7804127@big-north-conference
+UID:ds:2616:7639945@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
-SUMMARY:Pascack Valley High School at Fort Lee High School (Junior Varsit
+SUMMARY:Fort Lee High School vs Pascack Valley High School (Junior Varsit
  y Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2534:7546532@big-north-conference
@@ -132,22 +159,22 @@ SUMMARY:Dumont High School vs Fort Lee High School (Junior Varsity Girls
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2832:7479447@big-north-conference
+UID:ds:2616:7479447@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T174500
 DTEND;TZID=America/New_York:20270211T194500
-SUMMARY:Ridgefield Park High School vs Fort Lee High School (Junior Varsi
+SUMMARY:Fort Lee High School at Ridgefield Park High School (Junior Varsi
  ty Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:45 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2890:7760356@big-north-conference
+UID:ds:2616:7760356@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270212T173000
 DTEND;TZID=America/New_York:20270212T193000
-SUMMARY:Tenafly High School at Fort Lee High School (Junior Varsity Girls
+SUMMARY:Fort Lee High School vs Tenafly High School (Junior Varsity Girls
   Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2573:7476189@big-north-conference

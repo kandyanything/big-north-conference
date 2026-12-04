@@ -735,6 +735,33 @@ SUMMARY:Northern Highlands Regional High School vs River Dell Regional Hi
 DESCRIPTION:Junior Varsity Girls Field Hockey - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2633:7440900@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260909T161500
+DTEND;TZID=America/New_York:20260909T181500
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
+  (Freshman Boys Boys Soccer)
+DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2633:7555694@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260909T161500
+DTEND;TZID=America/New_York:20260909T181500
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
+  (Junior Varsity Boys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2633:7385734@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260909T161500
+DTEND;TZID=America/New_York:20260909T181500
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
+  (Varsity Girls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2669:7386023@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T161500
@@ -771,15 +798,6 @@ SUMMARY:Mahwah High School at Northern Highlands Regional High School (Va
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7385734@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260909T161500
-DTEND;TZID=America/New_York:20260909T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
-  (Varsity Girls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2770:7441360@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T161500
@@ -807,24 +825,6 @@ SUMMARY:Northern Highlands Regional High School vs Immaculate Heart Acade
 DESCRIPTION:Freshman Girls Girls Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7440900@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260909T161500
-DTEND;TZID=America/New_York:20260909T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
-  (Freshman Boys Boys Soccer)
-DESCRIPTION:Freshman Boys Boys Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7555694@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260909T161500
-DTEND;TZID=America/New_York:20260909T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
-  (Junior Varsity Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2770:7441359@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T173000
@@ -834,13 +834,13 @@ SUMMARY:Northern Highlands Regional High School at Wayne Valley High Scho
 DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7440902@big-north-conference
+UID:ds:2633:7440902@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T190000
 DTEND;TZID=America/New_York:20260909T210000
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Varsity Boys Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Away - 7:00 PM
+DESCRIPTION:Varsity Boys Boys Soccer - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2613:7386096@big-north-conference
@@ -879,22 +879,22 @@ SUMMARY:Northern Highlands Regional High School vs Mount Saint Dominic Ac
 DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7528012@big-north-conference
+UID:ds:2633:7528012@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260910T180000
 DTEND;TZID=America/New_York:20260910T200000
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Varsity Boys Football)
-DESCRIPTION:Varsity Boys Football - Away - 6:00 PM
+DESCRIPTION:Varsity Boys Football - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7441300@big-north-conference
+UID:ds:2633:7441300@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260910T190000
 DTEND;TZID=America/New_York:20260910T210000
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Varsity Boys Football)
-DESCRIPTION:Varsity Boys Football - Away - 7:00 PM
+DESCRIPTION:Varsity Boys Football - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7528294@big-north-conference
@@ -913,6 +913,15 @@ DTEND;TZID=America/New_York:20260914T143000
 SUMMARY:Northern Highlands Regional High School at Pascack Hills High Sch
  ool (Varsity Girls Girls Tennis)
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 12:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2633:7441302@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260914T161500
+DTEND;TZID=America/New_York:20260914T181500
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
+  (Boys (Sub Varsity) Football)
+DESCRIPTION:Boys (Sub Varsity) Football - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7591460@big-north-conference
@@ -1167,40 +1176,40 @@ SUMMARY:Academy of the Holy Angels vs Northern Highlands Regional High Sc
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7386101@big-north-conference
+UID:ds:2633:7386101@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T161500
 DTEND;TZID=America/New_York:20260918T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Varsity Girls Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
+DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7386436@big-north-conference
+UID:ds:2633:7386436@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T161500
 DTEND;TZID=America/New_York:20260918T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Varsity Girls Girls Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
+DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7530163@big-north-conference
+UID:ds:2633:7530163@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T161500
 DTEND;TZID=America/New_York:20260918T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Junior Varsity Girls Girls Tennis)
-DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 4:15 PM
+DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7554942@big-north-conference
+UID:ds:2633:7554942@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T161500
 DTEND;TZID=America/New_York:20260918T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Freshman Girls Girls Volleyball)
-DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:15 PM
+DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7441365@big-north-conference
@@ -1212,6 +1221,15 @@ SUMMARY:Northern Highlands Regional High School at Dwight-Englewood Schoo
 DESCRIPTION:Varsity Girls Field Hockey - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2633:7387102@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260918T173000
+DTEND;TZID=America/New_York:20260918T193000
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
+  (Junior Varsity Girls Girls Volleyball)
+DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2770:7530150@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T173000
@@ -1219,15 +1237,6 @@ DTEND;TZID=America/New_York:20260918T193000
 SUMMARY:Northern Highlands Regional High School at Dwight-Englewood Schoo
  l (Junior Varsity Girls Field Hockey)
 DESCRIPTION:Junior Varsity Girls Field Hockey - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7387102@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260918T173000
-DTEND;TZID=America/New_York:20260918T193000
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
-  (Junior Varsity Girls Girls Volleyball)
-DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7441303@big-north-conference
@@ -1383,6 +1392,15 @@ SUMMARY:Northern Valley Regional HS - Demarest vs Northern Highlands Regi
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2772:7530257@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260922T161500
+DTEND;TZID=America/New_York:20260922T181500
+SUMMARY:Northern Valley Regional HS - Old Tappan vs Northern Highlands Re
+ gional High School (Junior Varsity Boys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2772:7385764@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260922T161500
@@ -1408,15 +1426,6 @@ DTEND;TZID=America/New_York:20260922T181500
 SUMMARY:Northern Valley Regional HS - Old Tappan vs Northern Highlands Re
  gional High School (Freshman Boys Boys Soccer)
 DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2772:7530257@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260922T161500
-DTEND;TZID=America/New_York:20260922T181500
-SUMMARY:Northern Valley Regional HS - Old Tappan vs Northern Highlands Re
- gional High School (Junior Varsity Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2792:7387136@big-north-conference
@@ -1752,6 +1761,15 @@ SUMMARY:Bergen Catholic High School at Northern Highlands Regional High S
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2633:7445478@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260929T161500
+DTEND;TZID=America/New_York:20260929T181500
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
+  (Varsity Girls Girls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2770:7441371@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260929T161500
@@ -1768,15 +1786,6 @@ DTEND;TZID=America/New_York:20260929T181500
 SUMMARY:Northern Highlands Regional High School vs Saddle River Day Schoo
  l (Freshman Girls Girls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7445478@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260929T161500
-DTEND;TZID=America/New_York:20260929T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
-  (Varsity Girls Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7528459@big-north-conference
@@ -1995,6 +2004,33 @@ SUMMARY:Fair Lawn High School vs Northern Highlands Regional High School
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2770:7385355@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261005T161500
+DTEND;TZID=America/New_York:20261005T181500
+SUMMARY:Northern Highlands Regional High School at Ridgewood High School 
+ (Varsity Boys Boys Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7440932@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261005T161500
+DTEND;TZID=America/New_York:20261005T181500
+SUMMARY:Northern Highlands Regional High School at Ridgewood High School 
+ (Junior Varsity Boys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7588632@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261005T161500
+DTEND;TZID=America/New_York:20261005T181500
+SUMMARY:Northern Highlands Regional High School at Paramus High School (V
+ arsity Girls Girls Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2770:7386018@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261005T161500
@@ -2038,33 +2074,6 @@ DTEND;TZID=America/New_York:20261005T181500
 SUMMARY:Northern Highlands Regional High School at Ridgewood High School 
  (Freshman Boys Boys Soccer)
 DESCRIPTION:Freshman Boys Boys Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7385355@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261005T161500
-DTEND;TZID=America/New_York:20261005T181500
-SUMMARY:Northern Highlands Regional High School at Ridgewood High School 
- (Varsity Boys Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7440932@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261005T161500
-DTEND;TZID=America/New_York:20261005T181500
-SUMMARY:Northern Highlands Regional High School at Ridgewood High School 
- (Junior Varsity Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7588632@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261005T161500
-DTEND;TZID=America/New_York:20261005T181500
-SUMMARY:Northern Highlands Regional High School at Paramus High School (V
- arsity Girls Girls Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7588633@big-north-conference
@@ -2157,6 +2166,42 @@ SUMMARY:Northern Highlands Regional High School at Ramsey High School (Ju
 DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2633:7385519@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261007T161500
+DTEND;TZID=America/New_York:20261007T181500
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
+  (Varsity Boys Boys Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2633:7555903@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261007T161500
+DTEND;TZID=America/New_York:20261007T181500
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
+  (Varsity Girls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2633:7385625@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261007T161500
+DTEND;TZID=America/New_York:20261007T181500
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
+  (Junior Varsity Boys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2633:7385691@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261007T161500
+DTEND;TZID=America/New_York:20261007T181500
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
+  (Freshman Boys Boys Soccer)
+DESCRIPTION:Freshman Boys Boys Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2669:7441721@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T161500
@@ -2164,42 +2209,6 @@ DTEND;TZID=America/New_York:20261007T181500
 SUMMARY:Immaculate Heart Academy vs Northern Highlands Regional High Scho
  ol (Junior Varsity Girls Girls Soccer)
 DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7385519@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261007T161500
-DTEND;TZID=America/New_York:20261007T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
-  (Varsity Boys Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7555903@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261007T161500
-DTEND;TZID=America/New_York:20261007T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
-  (Varsity Girls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7385625@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261007T161500
-DTEND;TZID=America/New_York:20261007T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
-  (Junior Varsity Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7385691@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261007T161500
-DTEND;TZID=America/New_York:20261007T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
-  (Freshman Boys Boys Soccer)
-DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7660887@big-north-conference
@@ -2220,15 +2229,6 @@ SUMMARY:Northern Highlands Regional High School at Millburn High School (
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7386382@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261008T161500
-DTEND;TZID=America/New_York:20261008T181500
-SUMMARY:Northern Highlands Regional High School at Northern Valley Region
- al High (Freshman Girls Field Hockey)
-DESCRIPTION:Freshman Girls Field Hockey - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2770:7441376@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T161500
@@ -2236,6 +2236,15 @@ DTEND;TZID=America/New_York:20261008T181500
 SUMMARY:Northern Highlands Regional High School at Northern Valley Region
  al High (Varsity Girls Field Hockey)
 DESCRIPTION:Varsity Girls Field Hockey - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7386382@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261008T161500
+DTEND;TZID=America/New_York:20261008T181500
+SUMMARY:Northern Highlands Regional High School at Northern Valley Region
+ al High (Freshman Girls Field Hockey)
+DESCRIPTION:Freshman Girls Field Hockey - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2771:7386382@big-north-conference
@@ -2283,15 +2292,6 @@ SUMMARY:Northern Highlands Regional High School at Montclair High School
 DESCRIPTION:Freshman Girls Girls Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7386107@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261009T161500
-DTEND;TZID=America/New_York:20261009T181500
-SUMMARY:Northern Highlands Regional High School vs Ridgewood High School 
- (Varsity Girls Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2770:7445476@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261009T161500
@@ -2299,6 +2299,15 @@ DTEND;TZID=America/New_York:20261009T181500
 SUMMARY:Northern Highlands Regional High School at Ridgewood High School 
  (Junior Varsity Girls Girls Tennis)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7386107@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261009T161500
+DTEND;TZID=America/New_York:20261009T181500
+SUMMARY:Northern Highlands Regional High School vs Ridgewood High School 
+ (Varsity Girls Girls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7688040@big-north-conference
@@ -2517,24 +2526,6 @@ SUMMARY:Bergen County Technical High School vs Northern Highlands Regiona
 DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7553125@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261015T161500
-DTEND;TZID=America/New_York:20261015T181500
-SUMMARY:Northern Highlands Regional High School vs Ridgewood High School 
- (Freshman Girls Girls Volleyball)
-DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7694327@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261015T161500
-DTEND;TZID=America/New_York:20261015T181500
-SUMMARY:Northern Highlands Regional High School vs Montclair High School 
- (Freshman Girls Girls Soccer)
-DESCRIPTION:Freshman Girls Girls Soccer - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2770:7553124@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T161500
@@ -2551,6 +2542,24 @@ DTEND;TZID=America/New_York:20261015T181500
 SUMMARY:Northern Highlands Regional High School at Ridgewood High School 
  (Freshman Boys Boys Soccer)
 DESCRIPTION:Freshman Boys Boys Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7553125@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261015T161500
+DTEND;TZID=America/New_York:20261015T181500
+SUMMARY:Northern Highlands Regional High School vs Ridgewood High School 
+ (Freshman Girls Girls Volleyball)
+DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7694327@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261015T161500
+DTEND;TZID=America/New_York:20261015T181500
+SUMMARY:Northern Highlands Regional High School vs Montclair High School 
+ (Freshman Girls Girls Soccer)
+DESCRIPTION:Freshman Girls Girls Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7386443@big-north-conference
@@ -2697,6 +2706,15 @@ SUMMARY:Northern Highlands Regional High School at Ramapo High School (Fr
 DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2770:7701783@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261020T161500
+DTEND;TZID=America/New_York:20261020T181500
+SUMMARY:Northern Highlands Regional High School vs Ramapo High School (Ju
+ nior Varsity Girls Girls Soccer)
+DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2770:7441381@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261020T161500
@@ -2713,15 +2731,6 @@ DTEND;TZID=America/New_York:20261020T181500
 SUMMARY:Northern Highlands Regional High School at Ramapo High School (Ju
  nior Varsity Boys Boys Soccer)
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7701783@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261020T161500
-DTEND;TZID=America/New_York:20261020T181500
-SUMMARY:Northern Highlands Regional High School vs Ramapo High School (Ju
- nior Varsity Girls Girls Soccer)
-DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7386019@big-north-conference
@@ -2805,40 +2814,31 @@ SUMMARY:Fair Lawn High School at Northern Highlands Regional High School
 DESCRIPTION:Freshman Boys Boys Soccer - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7441384@big-north-conference
+UID:ds:2633:7468570@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261022T161500
 DTEND;TZID=America/New_York:20261022T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
-  (Varsity Girls Girls Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7468570@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261022T161500
-DTEND;TZID=America/New_York:20261022T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Freshman Girls Girls Volleyball)
-DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:15 PM
+DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7441383@big-north-conference
+UID:ds:2633:7441384@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261022T161500
+DTEND;TZID=America/New_York:20261022T181500
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
+  (Varsity Girls Girls Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2633:7441383@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261022T173000
 DTEND;TZID=America/New_York:20261022T193000
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Junior Varsity Girls Girls Volleyball)
-DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7480833@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261023T161500
-DTEND;TZID=America/New_York:20261023T181500
-SUMMARY:Northern Highlands Regional High School vs West Morris Central Hi
- gh School (Freshman Girls Girls Volleyball)
-DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:15 PM
+DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7441385@big-north-conference
@@ -2857,6 +2857,15 @@ DTEND;TZID=America/New_York:20261023T181500
 SUMMARY:Northern Highlands Regional High School vs West Morris Central Hi
  gh School (Varsity Girls Girls Volleyball)
 DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7480833@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261023T161500
+DTEND;TZID=America/New_York:20261023T181500
+SUMMARY:Northern Highlands Regional High School vs West Morris Central Hi
+ gh School (Freshman Girls Girls Volleyball)
+DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2772:7441385@big-north-conference
@@ -2958,15 +2967,6 @@ SUMMARY:Fair Lawn High School vs Northern Highlands Regional High School
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7521408@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261026T161500
-DTEND;TZID=America/New_York:20261026T181500
-SUMMARY:Northern Highlands Regional High School at Pascack Valley High Sc
- hool (Junior Varsity Boys Football)
-DESCRIPTION:Junior Varsity Boys Football - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2770:7441386@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261026T161500
@@ -2974,6 +2974,15 @@ DTEND;TZID=America/New_York:20261026T181500
 SUMMARY:Northern Highlands Regional High School at Westwood Regional Seni
  or High School (Varsity Girls Field Hockey)
 DESCRIPTION:Varsity Girls Field Hockey - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7521408@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261026T161500
+DTEND;TZID=America/New_York:20261026T181500
+SUMMARY:Northern Highlands Regional High School at Pascack Valley High Sc
+ hool (Junior Varsity Boys Football)
+DESCRIPTION:Junior Varsity Boys Football - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7536154@big-north-conference
@@ -3273,22 +3282,22 @@ SUMMARY:Northern Highlands Regional High School at Ramapo High School (Va
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7666306@big-north-conference
+UID:ds:2633:7666306@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261202T160000
 DTEND;TZID=America/New_York:20261202T180000
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7666297@big-north-conference
+UID:ds:2633:7801537@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261202T161500
 DTEND;TZID=America/New_York:20261202T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Varsity Boys Boys Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Away - 4:15 PM
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7604064@big-north-conference
@@ -3768,22 +3777,22 @@ SUMMARY:Northern Highlands Regional High School at Wayne Valley High Scho
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7528614@big-north-conference
+UID:ds:2633:7802064@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T173000
 DTEND;TZID=America/New_York:20261216T193000
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Junior Varsity Boys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7528613@big-north-conference
+UID:ds:2633:7528613@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T203000
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:30 PM
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2592:7802085@big-north-conference
@@ -3793,6 +3802,15 @@ DTEND;TZID=America/New_York:20261216T213000
 SUMMARY:Don Bosco Prep vs Northern Highlands Regional High School (Junior
   Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 7:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2633:7802137@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261217T161500
+DTEND;TZID=America/New_York:20261217T181500
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
+  (Varsity Coed Coed Swimming)
+DESCRIPTION:Varsity Coed Coed Swimming - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7449424@big-north-conference
@@ -4560,15 +4578,6 @@ SUMMARY:West Milford High School vs Northern Highlands Regional High Scho
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7528662@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T173000
-DTEND;TZID=America/New_York:20270107T193000
-SUMMARY:Northern Highlands Regional High School at Ramapo High School (Ju
- nior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2770:7802936@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T173000
@@ -4576,6 +4585,15 @@ DTEND;TZID=America/New_York:20270107T193000
 SUMMARY:Northern Highlands Regional High School vs Ramapo High School (Ju
  nior Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7528662@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T173000
+DTEND;TZID=America/New_York:20270107T193000
+SUMMARY:Northern Highlands Regional High School at Ramapo High School (Ju
+ nior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7802975@big-north-conference
@@ -4686,13 +4704,13 @@ SUMMARY:Northern Highlands Regional High School at West Essex High School
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7689461@big-north-conference
+UID:ds:2633:7689461@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270110T180000
 DTEND;TZID=America/New_York:20270110T200000
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Varsity Girls Girls Competition Cheer)
-DESCRIPTION:Varsity Girls Girls Competition Cheer - Away - 6:00 PM
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2592:7726263@big-north-conference
@@ -4704,7 +4722,7 @@ SUMMARY:Don Bosco Prep at Northern Highlands Regional High School (Varsit
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7803141@big-north-conference
+UID:ds:2770:7768765@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T160000
 DTEND;TZID=America/New_York:20270111T180000
@@ -4731,6 +4749,15 @@ SUMMARY:Don Bosco Prep vs Northern Highlands Regional High School (Varsit
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2770:7771789@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T161500
+DTEND;TZID=America/New_York:20270111T181500
+SUMMARY:Northern Highlands Regional High School vs Cliffside Park High Sc
+ hool (Varsity Girls Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2770:7788373@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T161500
@@ -4749,16 +4776,7 @@ SUMMARY:Northern Highlands Regional High School at Saint Joseph Regional
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7771789@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270111T161500
-DTEND;TZID=America/New_York:20270111T181500
-SUMMARY:Northern Highlands Regional High School vs Cliffside Park High Sc
- hool (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7803171@big-north-conference
+UID:ds:2770:7587227@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T183000
 DTEND;TZID=America/New_York:20270111T203000
@@ -4803,7 +4821,7 @@ SUMMARY:Northern Highlands Regional High School at Ridgewood High School
 DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7803204@big-north-conference
+UID:ds:2770:7449449@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T161500
 DTEND;TZID=America/New_York:20270112T181500
@@ -4848,7 +4866,7 @@ SUMMARY:Northern Highlands Regional High School at Ridgewood High School
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7803232@big-north-conference
+UID:ds:2770:7449446@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T193000
@@ -4857,7 +4875,7 @@ SUMMARY:Northern Highlands Regional High School vs Ridgewood High School
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7803262@big-north-conference
+UID:ds:2770:7449445@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T210000
@@ -4893,13 +4911,22 @@ SUMMARY:Fair Lawn High School at Northern Highlands Regional High School
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7592779@big-north-conference
+UID:ds:2633:7449852@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T161500
 DTEND;TZID=America/New_York:20270114T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
+  (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2633:7803368@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T161500
+DTEND;TZID=America/New_York:20270114T181500
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Freshman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:15 PM
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7837710@big-north-conference
@@ -4911,15 +4938,6 @@ SUMMARY:Northern Highlands Regional High School at River Dell Regional Hi
 DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7803357@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T161500
-DTEND;TZID=America/New_York:20270114T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
-  (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2770:7803388@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T163000
@@ -4929,22 +4947,22 @@ SUMMARY:Northern Highlands Regional High School at TBD (Varsity Coed Coed
 DESCRIPTION:Varsity Coed Coed Indoor Track - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7449853@big-north-conference
+UID:ds:2633:7449853@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T173000
 DTEND;TZID=America/New_York:20270114T193000
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Junior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7592778@big-north-conference
+UID:ds:2633:7592778@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T173000
 DTEND;TZID=America/New_York:20270114T193000
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Junior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:32754:7803427@big-north-conference
@@ -4965,16 +4983,16 @@ SUMMARY:Bergen County Technical High School at Northern Highlands Regiona
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7592777@big-north-conference
+UID:ds:2633:7592777@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T210000
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7803460@big-north-conference
+UID:ds:2770:7676544@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T161500
 DTEND;TZID=America/New_York:20270115T181500
@@ -5064,7 +5082,7 @@ SUMMARY:Northern Highlands Regional High School vs Glen Rock High School
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7689463@big-north-conference
+UID:ds:2770:7803571@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270117T180000
 DTEND;TZID=America/New_York:20270117T200000
@@ -5145,7 +5163,7 @@ SUMMARY:Northern Highlands Regional High School vs Pascack Hills High Sch
 DESCRIPTION:Freshman Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7528675@big-north-conference
+UID:ds:32754:7803674@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T163000
 DTEND;TZID=America/New_York:20270119T183000
@@ -5262,13 +5280,13 @@ SUMMARY:Northern Highlands Regional High School vs Suffern High School (V
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7667608@big-north-conference
+UID:ds:2633:7667608@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T161500
 DTEND;TZID=America/New_York:20270121T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Home - 4:15 PM
+DESCRIPTION:Varsity Girls Girls Bowling - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7803827@big-north-conference
@@ -5487,13 +5505,13 @@ SUMMARY:Northern Highlands Regional High School vs Butler High School (Va
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7759957@big-north-conference
+UID:ds:2633:7759957@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T180000
 DTEND;TZID=America/New_York:20270125T200000
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Varsity Girls Girls Competition Cheer)
-DESCRIPTION:Varsity Girls Girls Competition Cheer - Home - 6:00 PM
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7528773@big-north-conference
@@ -5685,7 +5703,7 @@ SUMMARY:Northern Highlands Regional High School vs TBD (Varsity Coed Coed
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7604528@big-north-conference
+UID:ds:2770:7804191@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T173000
 DTEND;TZID=America/New_York:20270127T193000
@@ -5703,22 +5721,22 @@ SUMMARY:Northern Highlands Regional High School at Westwood Regional Seni
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7683943@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270127T190000
-DTEND;TZID=America/New_York:20270127T210000
-SUMMARY:Northern Highlands Regional High School at Mahwah High School (Va
- rsity Girls Girls Wrestling)
-DESCRIPTION:Varsity Girls Girls Wrestling - Away - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7804212@big-north-conference
+UID:ds:2770:7528639@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T190000
 DTEND;TZID=America/New_York:20270127T210000
 SUMMARY:Northern Highlands Regional High School at Westwood Regional Seni
  or High School (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7804219@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270127T190000
+DTEND;TZID=America/New_York:20270127T210000
+SUMMARY:Northern Highlands Regional High School at Mahwah High School (Va
+ rsity Girls Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2613:7790243@big-north-conference
@@ -5775,7 +5793,7 @@ SUMMARY:Northern Highlands Regional High School at TBD (Varsity Coed Coed
 DESCRIPTION:Varsity Coed Coed Indoor Track - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7804286@big-north-conference
+UID:ds:2770:7655392@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T180000
 DTEND;TZID=America/New_York:20270129T200000
@@ -6189,40 +6207,40 @@ SUMMARY:Northern Highlands Regional High School vs Ridgewood High School
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7804858@big-north-conference
+UID:ds:2633:7804858@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T160000
 DTEND;TZID=America/New_York:20270211T180000
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Freshman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7449678@big-north-conference
+UID:ds:2633:7449678@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T161500
 DTEND;TZID=America/New_York:20270211T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:15 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7449680@big-north-conference
+UID:ds:2633:7449680@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T161500
 DTEND;TZID=America/New_York:20270211T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Freshman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:15 PM
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7528784@big-north-conference
+UID:ds:2633:7528784@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T161500
 DTEND;TZID=America/New_York:20270211T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7778879@big-north-conference
@@ -6234,31 +6252,31 @@ SUMMARY:Northern Highlands Regional High School at Pascack Hills High Sch
 DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7449679@big-north-conference
+UID:ds:2633:7449679@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T173000
 DTEND;TZID=America/New_York:20270211T193000
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Junior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7593616@big-north-conference
+UID:ds:2633:7593616@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T173000
 DTEND;TZID=America/New_York:20270211T193000
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Junior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7593615@big-north-conference
+UID:ds:2633:7593615@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T190000
 DTEND;TZID=America/New_York:20270211T210000
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7447058@big-north-conference
@@ -6504,22 +6522,22 @@ SUMMARY:Northern Highlands Regional High School vs Mountain Lakes High Sc
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7743265@big-north-conference
+UID:ds:2616:7743265@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270324T161500
 DTEND;TZID=America/New_York:20270324T181500
-SUMMARY:Northern Highlands Regional High School vs Fort Lee High School (
+SUMMARY:Fort Lee High School at Northern Highlands Regional High School (
  Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
+DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7743266@big-north-conference
+UID:ds:2616:7743266@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270324T161500
 DTEND;TZID=America/New_York:20270324T181500
-SUMMARY:Northern Highlands Regional High School vs Fort Lee High School (
+SUMMARY:Fort Lee High School at Northern Highlands Regional High School (
  Junior Varsity Girls Softball)
-DESCRIPTION:Junior Varsity Girls Softball - Home - 4:15 PM
+DESCRIPTION:Junior Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7709281@big-north-conference
@@ -7161,6 +7179,15 @@ SUMMARY:DePaul Catholic High School at Northern Highlands Regional High S
 DESCRIPTION:Freshman Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2633:7535275@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270414T161500
+DTEND;TZID=America/New_York:20270414T181500
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
+  (Varsity Boys Boys Tennis)
+DESCRIPTION:Varsity Boys Boys Tennis - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2770:7535104@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270414T161500
@@ -7179,13 +7206,22 @@ SUMMARY:Northern Highlands Regional High School at Ridgewood High School
 DESCRIPTION:Junior Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7535275@big-north-conference
+UID:ds:2633:7535112@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270414T161500
-DTEND;TZID=America/New_York:20270414T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
-  (Varsity Boys Boys Tennis)
-DESCRIPTION:Varsity Boys Boys Tennis - Home - 4:15 PM
+DTSTART;TZID=America/New_York:20270416T161500
+DTEND;TZID=America/New_York:20270416T181500
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
+  (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2633:7535113@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270416T161500
+DTEND;TZID=America/New_York:20270416T181500
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
+  (Junior Varsity Girls Softball)
+DESCRIPTION:Junior Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2670:7534951@big-north-conference
@@ -7213,24 +7249,6 @@ DTEND;TZID=America/New_York:20270416T181500
 SUMMARY:Indian Hills High School vs Northern Highlands Regional High Scho
  ol (Freshman Boys Baseball)
 DESCRIPTION:Freshman Boys Baseball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7535112@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270416T161500
-DTEND;TZID=America/New_York:20270416T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
-  (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7535113@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270416T161500
-DTEND;TZID=America/New_York:20270416T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
-  (Junior Varsity Girls Softball)
-DESCRIPTION:Junior Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7535279@big-north-conference
@@ -7692,6 +7710,15 @@ SUMMARY:Fair Lawn High School at Northern Highlands Regional High School
 DESCRIPTION:Junior Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2633:7535309@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T161500
+DTEND;TZID=America/New_York:20270428T181500
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
+  (Varsity Boys Boys Tennis)
+DESCRIPTION:Varsity Boys Boys Tennis - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2770:7534991@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270428T161500
@@ -7717,15 +7744,6 @@ DTEND;TZID=America/New_York:20270428T181500
 SUMMARY:Northern Highlands Regional High School at Ramapo High School (Fr
  eshman Boys Baseball)
 DESCRIPTION:Freshman Boys Baseball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2770:7535309@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270428T161500
-DTEND;TZID=America/New_York:20270428T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
-  (Varsity Boys Boys Tennis)
-DESCRIPTION:Varsity Boys Boys Tennis - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7614093@big-north-conference
@@ -7845,22 +7863,22 @@ SUMMARY:Northern Highlands Regional High School vs Wayne Valley High Scho
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7535014@big-north-conference
+UID:ds:2633:7535014@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270503T161500
 DTEND;TZID=America/New_York:20270503T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Varsity Boys Baseball)
-DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
+DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7535015@big-north-conference
+UID:ds:2633:7535015@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270503T161500
 DTEND;TZID=America/New_York:20270503T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Junior Varsity Boys Baseball)
-DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:15 PM
+DESCRIPTION:Junior Varsity Boys Baseball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7535153@big-north-conference
@@ -7926,40 +7944,40 @@ SUMMARY:Northern Highlands Regional High School at Glen Ridge High School
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7535024@big-north-conference
+UID:ds:2633:7535024@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270505T161500
 DTEND;TZID=America/New_York:20270505T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Varsity Boys Baseball)
-DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
+DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7535025@big-north-conference
+UID:ds:2633:7535025@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270505T161500
 DTEND;TZID=America/New_York:20270505T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Junior Varsity Boys Baseball)
-DESCRIPTION:Junior Varsity Boys Baseball - Home - 4:15 PM
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7535163@big-north-conference
+UID:ds:2633:7535163@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270505T161500
 DTEND;TZID=America/New_York:20270505T181500
-SUMMARY:Northern Highlands Regional High School vs Hackensack High School
+SUMMARY:Hackensack High School at Northern Highlands Regional High School
   (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
+DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7535164@big-north-conference
+UID:ds:2633:7535164@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270505T161500
 DTEND;TZID=America/New_York:20270505T181500
-SUMMARY:Northern Highlands Regional High School at Hackensack High School
+SUMMARY:Hackensack High School vs Northern Highlands Regional High School
   (Junior Varsity Girls Softball)
-DESCRIPTION:Junior Varsity Girls Softball - Away - 4:15 PM
+DESCRIPTION:Junior Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7535329@big-north-conference
