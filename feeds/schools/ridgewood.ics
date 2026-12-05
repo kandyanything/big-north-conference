@@ -671,15 +671,6 @@ SUMMARY:Hackensack High School at Ridgewood High School (Freshman Boys Bo
 DESCRIPTION:Freshman Boys Boys Soccer - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2633:7385353@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260916T161500
-DTEND;TZID=America/New_York:20260916T181500
-SUMMARY:Hackensack High School at Ridgewood High School (Varsity Boys Boy
- s Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2633:7507292@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T161500
@@ -705,6 +696,15 @@ DTEND;TZID=America/New_York:20260916T181500
 SUMMARY:Hackensack High School vs Ridgewood High School (Freshman Girls G
  irls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2633:7385353@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260916T161500
+DTEND;TZID=America/New_York:20260916T181500
+SUMMARY:Hackensack High School at Ridgewood High School (Varsity Boys Boy
+ s Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7386144@big-north-conference
@@ -1786,15 +1786,6 @@ SUMMARY:Northern Highlands Regional High School at Ridgewood High School
 DESCRIPTION:Freshman Girls Girls Soccer - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7573089@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261013T161500
-DTEND;TZID=America/New_York:20261013T181500
-SUMMARY:Ridgewood High School vs River Dell Regional High School (Freshma
- n Girls Girls Tennis)
-DESCRIPTION:Freshman Girls Girls Tennis - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2833:7689189@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261013T161500
@@ -1802,6 +1793,15 @@ DTEND;TZID=America/New_York:20261013T181500
 SUMMARY:Ridgewood High School vs Leonia High School (Varsity Boys Boys So
  ccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2833:7573089@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261013T161500
+DTEND;TZID=America/New_York:20261013T181500
+SUMMARY:Ridgewood High School vs River Dell Regional High School (Freshma
+ n Girls Girls Tennis)
+DESCRIPTION:Freshman Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2834:7573089@big-north-conference
@@ -3287,7 +3287,7 @@ SUMMARY:Ridgewood High School at Kinnelon High School (Junior Varsity Boy
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7802612@big-north-conference
+UID:ds:2823:7775973@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T093000
 DTEND;TZID=America/New_York:20261229T113000
@@ -3456,7 +3456,7 @@ SUMMARY:Passaic County Technical Institute vs Ridgewood High School (Vars
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7802852@big-north-conference
+UID:ds:2794:7530162@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T200000
@@ -3465,7 +3465,7 @@ SUMMARY:Passaic County Technical Institute vs Ridgewood High School (Juni
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7802872@big-north-conference
+UID:ds:2533:7756643@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T144500
 DTEND;TZID=America/New_York:20270107T164500
@@ -3492,7 +3492,7 @@ SUMMARY:Hackensack High School at Ridgewood High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2633:7525318@big-north-conference
+UID:ds:2633:7802906@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T161500
 DTEND;TZID=America/New_York:20270107T181500
@@ -3501,7 +3501,7 @@ SUMMARY:Hackensack High School at Ridgewood High School (Freshman Boys Bo
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7802906@big-north-conference
+UID:ds:2833:7525318@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T161500
 DTEND;TZID=America/New_York:20270107T181500
@@ -3546,7 +3546,7 @@ SUMMARY:Mahwah High School vs Ridgewood High School (Varsity Coed Coed Bo
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7701204@big-north-conference
+UID:ds:2833:7803006@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T160000
 DTEND;TZID=America/New_York:20270108T180000
@@ -3663,15 +3663,6 @@ SUMMARY:Ridgewood High School at Indian Hills High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7756654@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270111T144500
-DTEND;TZID=America/New_York:20270111T164500
-SUMMARY:Ridgewood High School vs River Dell Regional High School (Varsity
-  Girls Girls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Home - 2:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2833:7694368@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T144500
@@ -3679,6 +3670,15 @@ DTEND;TZID=America/New_York:20270111T164500
 SUMMARY:Ridgewood High School vs River Dell Regional High School (Varsity
   Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 2:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2833:7756654@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T144500
+DTEND;TZID=America/New_York:20270111T164500
+SUMMARY:Ridgewood High School vs River Dell Regional High School (Varsity
+  Girls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Home - 2:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2834:7694368@big-north-conference
@@ -3951,7 +3951,7 @@ SUMMARY:Ridgewood High School at Saint Peters Prep (Junior Varsity Boys B
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7803479@big-north-conference
+UID:ds:2833:7732561@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T201500
 DTEND;TZID=America/New_York:20270115T221500
@@ -4057,7 +4057,7 @@ SUMMARY:Hackensack High School vs Ridgewood High School (Varsity Girls Gi
 DESCRIPTION:Varsity Girls Girls Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7735075@big-north-conference
+UID:ds:2833:7803631@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T160000
 DTEND;TZID=America/New_York:20270119T180000
@@ -4093,16 +4093,16 @@ SUMMARY:Northern Valley Regional HS - Demarest at Ridgewood High School (
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7525394@big-north-conference
+UID:ds:2833:7803645@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T161500
 DTEND;TZID=America/New_York:20270119T181500
-SUMMARY:Ridgewood High School vs Northern Valley Regional High (Varsity G
- irls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
+SUMMARY:Ridgewood High School at Northern Valley Regional High (Boys (9) 
+ Basketball)
+DESCRIPTION:Boys (9) Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7776110@big-north-conference
+UID:ds:2833:7803671@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T161500
 DTEND;TZID=America/New_York:20270119T181500
@@ -4111,13 +4111,13 @@ SUMMARY:Ridgewood High School vs Northern Valley Regional High (Girls (9)
 DESCRIPTION:Girls (9) Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7803645@big-north-conference
+UID:ds:2833:7525394@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T161500
 DTEND;TZID=America/New_York:20270119T181500
-SUMMARY:Ridgewood High School at Northern Valley Regional High (Boys (9) 
- Basketball)
-DESCRIPTION:Boys (9) Basketball - Away - 4:15 PM
+SUMMARY:Ridgewood High School vs Northern Valley Regional High (Varsity G
+ irls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2771:7803692@big-north-conference
@@ -4523,7 +4523,7 @@ SUMMARY:Ramapo High School vs Ridgewood High School (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7672558@big-north-conference
+UID:ds:2833:7804267@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T160000
 DTEND;TZID=America/New_York:20270129T180000
@@ -4550,7 +4550,7 @@ SUMMARY:Ridgewood High School at Belleville High School (Junior Varsity B
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7561823@big-north-conference
+UID:ds:2833:7789395@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T100000
 DTEND;TZID=America/New_York:20270130T120000
@@ -4568,7 +4568,7 @@ SUMMARY:Ridgewood High School vs North Hunterdon High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 6:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7666924@big-north-conference
+UID:ds:2833:7785125@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270131T195000
 DTEND;TZID=America/New_York:20270131T215000
