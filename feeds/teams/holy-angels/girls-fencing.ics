@@ -107,11 +107,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:43369:7843583@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
+DTSTART;TZID=America/New_York:20270121T180000
+DTEND;TZID=America/New_York:20270121T200000
 SUMMARY:Academy of the Holy Angels at Montclair High School (Varsity Girl
  s Girls Fencing)
-DESCRIPTION:Varsity Girls Girls Fencing - Away
+DESCRIPTION:Varsity Girls Girls Fencing - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:43369:7654899@big-north-conference

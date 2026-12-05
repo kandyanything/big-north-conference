@@ -1158,15 +1158,6 @@ SUMMARY:Pascack Hills High School vs Ramsey High School (Varsity Girls Gi
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7558376@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T161500
-DTEND;TZID=America/New_York:20260923T181500
-SUMMARY:Northern Highlands Regional High School vs Ramsey High School (Fr
- eshman Girls Field Hockey)
-DESCRIPTION:Freshman Girls Field Hockey - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2770:7440916@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T161500
@@ -1174,6 +1165,15 @@ DTEND;TZID=America/New_York:20260923T181500
 SUMMARY:Northern Highlands Regional High School at Ramsey High School (Fr
  eshman Girls Girls Soccer)
 DESCRIPTION:Freshman Girls Girls Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7558376@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260923T161500
+DTEND;TZID=America/New_York:20260923T181500
+SUMMARY:Northern Highlands Regional High School vs Ramsey High School (Fr
+ eshman Girls Field Hockey)
+DESCRIPTION:Freshman Girls Field Hockey - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2787:7414299@big-north-conference
@@ -3057,7 +3057,7 @@ SUMMARY:Ramsey High School at Westwood Regional Senior High School (Varsi
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7434159@big-north-conference
+UID:ds:2823:7801680@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T161500
 DTEND;TZID=America/New_York:20261208T181500
@@ -3075,7 +3075,7 @@ SUMMARY:Ramsey High School vs Tenafly High School (Junior Varsity Boys Bo
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7434164@big-north-conference
+UID:ds:2823:7801699@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T183000
 DTEND;TZID=America/New_York:20261208T203000
@@ -3623,7 +3623,7 @@ SUMMARY:Northern Highlands Regional High School at Ramsey High School (Va
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7802384@big-north-conference
+UID:ds:2823:7738747@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T161500
 DTEND;TZID=America/New_York:20261221T181500
@@ -3695,7 +3695,7 @@ SUMMARY:Ramsey High School vs Manchester Regional High School (Varsity Bo
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7787785@big-north-conference
+UID:ds:2823:7742399@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T150000
 DTEND;TZID=America/New_York:20261223T170000
@@ -4224,7 +4224,7 @@ SUMMARY:Ramsey High School at Westwood Regional Senior High School (Junio
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7803324@big-north-conference
+UID:ds:2823:7459201@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T210000
@@ -4457,7 +4457,7 @@ SUMMARY:Passaic County Technical Institute at Ramsey High School (Varsity
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7803600@big-north-conference
+UID:ds:2823:7742666@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270118T180000
 DTEND;TZID=America/New_York:20270118T200000
@@ -4502,7 +4502,7 @@ SUMMARY:Mahwah High School at Ramsey High School (Middle School Boys Boys
 DESCRIPTION:Middle School Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7803666@big-north-conference
+UID:ds:2823:7803665@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T161500
 DTEND;TZID=America/New_York:20270119T181500
@@ -4574,7 +4574,7 @@ SUMMARY:Cliffside Park High School at Ramsey High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2573:7440772@big-north-conference
+UID:ds:2573:7803716@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T190000
 DTEND;TZID=America/New_York:20270119T210000
@@ -4601,7 +4601,7 @@ SUMMARY:Ramsey High School at Randolph High School (Varsity Boys Boys Ice
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 5:50 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2792:7513131@big-north-conference
+UID:ds:2792:7803780@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T180000
 DTEND;TZID=America/New_York:20270120T200000
@@ -4870,7 +4870,7 @@ SUMMARY:Ramsey High School vs Ridgefield Park High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2689:7804157@big-north-conference
+UID:ds:2689:7778031@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T201500
 DTEND;TZID=America/New_York:20270126T221500
