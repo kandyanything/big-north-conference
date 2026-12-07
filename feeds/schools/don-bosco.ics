@@ -299,14 +299,6 @@ SUMMARY:Don Bosco Prep vs Saint Joseph Regional High School (Freshman Boy
 DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2574:7592262@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260924T160000
-DTEND;TZID=America/New_York:20260924T180000
-SUMMARY:Clifton High School vs Don Bosco Prep (Freshman Boys Boys Soccer)
-DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2574:7566026@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260924T160000
@@ -314,6 +306,14 @@ DTEND;TZID=America/New_York:20260924T180000
 SUMMARY:Clifton High School at Don Bosco Prep (Junior Varsity Boys Boys S
  occer)
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2574:7592262@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260924T160000
+DTEND;TZID=America/New_York:20260924T180000
+SUMMARY:Clifton High School vs Don Bosco Prep (Freshman Boys Boys Soccer)
+DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2574:7566003@big-north-conference
@@ -714,6 +714,15 @@ SUMMARY:Don Bosco Prep vs Saint Joseph Regional High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2533:7752809@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261203T153000
+DTEND;TZID=America/New_York:20261203T173000
+SUMMARY:Bergen Catholic High School at Don Bosco Prep (Junior Varsity Boy
+ s Boys Bowling)
+DESCRIPTION:Junior Varsity Boys Boys Bowling - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2533:7801543@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261203T153000
@@ -721,15 +730,6 @@ DTEND;TZID=America/New_York:20261203T173000
 SUMMARY:Bergen Catholic High School at Don Bosco Prep (Varsity Boys Boys 
  Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2533:7801547@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261203T153000
-DTEND;TZID=America/New_York:20261203T173000
-SUMMARY:Bergen Catholic High School at Don Bosco Prep (Junior Varsity Boy
- s Boys Bowling)
-DESCRIPTION:Junior Varsity Boys Boys Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2592:7685907@big-north-conference
@@ -1021,7 +1021,7 @@ SUMMARY:Don Bosco Prep vs TBD (Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7802346@big-north-conference
+UID:ds:2533:7673575@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T194500
 DTEND;TZID=America/New_York:20261219T214500
@@ -1561,7 +1561,7 @@ SUMMARY:Don Bosco Prep vs Ramapo High School (Varsity Boys Boys Basketbal
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2592:7660930@big-north-conference
+UID:ds:2592:7803908@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T160000
 DTEND;TZID=America/New_York:20270122T180000
@@ -1632,22 +1632,22 @@ SUMMARY:Don Bosco Prep at Princeton Day School (Varsity Boys Boys Ice Hoc
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7804161@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270127T153000
-DTEND;TZID=America/New_York:20270127T173000
-SUMMARY:Bergen Catholic High School vs Don Bosco Prep (Junior Varsity Boy
- s Boys Bowling)
-DESCRIPTION:Junior Varsity Boys Boys Bowling - Home - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2533:7804160@big-north-conference
+UID:ds:2533:7670168@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T153000
 DTEND;TZID=America/New_York:20270127T173000
 SUMMARY:Bergen Catholic High School vs Don Bosco Prep (Varsity Boys Boys 
  Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2533:7752824@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270127T153000
+DTEND;TZID=America/New_York:20270127T173000
+SUMMARY:Bergen Catholic High School vs Don Bosco Prep (Junior Varsity Boy
+ s Boys Bowling)
+DESCRIPTION:Junior Varsity Boys Boys Bowling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2592:7678540@big-north-conference
@@ -1668,7 +1668,7 @@ SUMMARY:Don Bosco Prep vs Ramapo High School (Junior Varsity Boys Boys Ic
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2592:7723804@big-north-conference
+UID:ds:2592:7804235@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T160000
 DTEND;TZID=America/New_York:20270128T180000
@@ -1692,7 +1692,7 @@ SUMMARY:Don Bosco Prep vs TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2592:7724366@big-north-conference
+UID:ds:2592:7804263@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T151500
 DTEND;TZID=America/New_York:20270129T171500
