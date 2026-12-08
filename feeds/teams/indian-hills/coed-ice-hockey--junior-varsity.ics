@@ -24,13 +24,40 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2670:7837221@big-north-conference
+UID:ds:2670:7846854@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261206T200000
 DTEND;TZID=America/New_York:20261206T220000
-SUMMARY:Indian Hills High School at Kinnelon High School (Junior Varsity 
+SUMMARY:Indian Hills High School vs Kinnelon High School (Junior Varsity 
  Coed Coed Ice Hockey)
-DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 8:00 PM
+DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Home - 8:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7846872@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261219T203000
+DTEND;TZID=America/New_York:20261219T223000
+SUMMARY:Indian Hills High School vs Saint Peters Prep (Junior Varsity Coe
+ d Coed Ice Hockey)
+DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Home - 8:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7846881@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261227T210000
+DTEND;TZID=America/New_York:20261227T230000
+SUMMARY:Indian Hills High School at Saint Peters Prep (Junior Varsity Coe
+ d Coed Ice Hockey)
+DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 9:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7846889@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T144500
+DTEND;TZID=America/New_York:20270102T164500
+SUMMARY:Indian Hills High School vs West Essex High School (Junior Varsit
+ y Coed Coed Ice Hockey)
+DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Home - 2:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2670:7823521@big-north-conference
@@ -40,6 +67,15 @@ DTEND;TZID=America/New_York:20270116T204500
 SUMMARY:Indian Hills High School at Paramus High School (Junior Varsity C
  oed Coed Ice Hockey)
 DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 6:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2931:7846975@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270130T213000
+DTEND;TZID=America/New_York:20270130T233000
+SUMMARY:West Milford High School at Indian Hills High School (Junior Vars
+ ity Coed Coed Ice Hockey)
+DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 9:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2670:7824079@big-north-conference
