@@ -24,6 +24,42 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ds:2676:7848326@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270402T190000
+DTEND;TZID=America/New_York:20270402T210000
+SUMMARY:John F. Kennedy High School at Ridgewood High School (Varsity Gir
+ ls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2822:7848331@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270415T190000
+DTEND;TZID=America/New_York:20270415T210000
+SUMMARY:Ramapo High School at Ridgewood High School (Varsity Girls Flag F
+ ootball)
+DESCRIPTION:Varsity Girls Flag Football - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2613:7848335@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270420T161500
+DTEND;TZID=America/New_York:20270420T181500
+SUMMARY:Fair Lawn High School at Ridgewood High School (Varsity Girls Fla
+ g Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2604:7848336@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270429T161500
+DTEND;TZID=America/New_York:20270429T181500
+SUMMARY:Eastside High School at Ridgewood High School (Varsity Girls Flag
+  Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2794:7756125@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270504T180000
@@ -33,6 +69,15 @@ SUMMARY:Passaic County Technical Institute vs Ridgewood High School (Vars
 DESCRIPTION:Varsity Girls Flag Football - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2833:7848342@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270506T163000
+DTEND;TZID=America/New_York:20270506T183000
+SUMMARY:Ridgewood High School vs Union City High School (Varsity Girls Fl
+ ag Football)
+DESCRIPTION:Varsity Girls Flag Football - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2788:7735358@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270513T170000
@@ -40,5 +85,14 @@ DTEND;TZID=America/New_York:20270513T190000
 SUMMARY:Paramus High School vs Ridgewood High School (Varsity Girls Flag 
  Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2833:7848350@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T161500
+DTEND;TZID=America/New_York:20270518T181500
+SUMMARY:Ridgewood High School vs Tenafly High School (Varsity Girls Flag 
+ Football)
+DESCRIPTION:Varsity Girls Flag Football - Home - 4:15 PM
 END:VEVENT
 END:VCALENDAR
