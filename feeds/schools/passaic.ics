@@ -641,15 +641,6 @@ SUMMARY:John F. Kennedy High School vs Passaic High School (Junior Varsit
 DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2597:7621574@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260919T110000
-DTEND;TZID=America/New_York:20260919T130000
-SUMMARY:Dwight Morrow High School vs Passaic High School (Varsity Boys Bo
- ys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Home - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2597:7621581@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260919T110000
@@ -657,6 +648,15 @@ DTEND;TZID=America/New_York:20260919T130000
 SUMMARY:Dwight Morrow High School vs Passaic High School (Junior Varsity 
  Boys Boys Soccer)
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2597:7621574@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260919T110000
+DTEND;TZID=America/New_York:20260919T130000
+SUMMARY:Dwight Morrow High School vs Passaic High School (Varsity Boys Bo
+ ys Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2795:7545626@big-north-conference
@@ -1628,15 +1628,6 @@ SUMMARY:Passaic County Technical Institute vs Passaic High School (Junior
 DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7547292@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261021T161500
-DTEND;TZID=America/New_York:20261021T181500
-SUMMARY:Passaic High School vs Fairview Middle School (Middle School Girl
- s Girls Volleyball)
-DESCRIPTION:Middle School Girls Girls Volleyball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2795:7547151@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261021T161500
@@ -1653,6 +1644,15 @@ DTEND;TZID=America/New_York:20261021T181500
 SUMMARY:Passaic High School vs South Hackensack Middle School (Middle Sch
  ool Boys Boys Soccer)
 DESCRIPTION:Middle School Boys Boys Soccer - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2795:7547292@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261021T161500
+DTEND;TZID=America/New_York:20261021T181500
+SUMMARY:Passaic High School vs Fairview Middle School (Middle School Girl
+ s Girls Volleyball)
+DESCRIPTION:Middle School Girls Girls Volleyball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2604:7545825@big-north-conference
@@ -2003,7 +2003,7 @@ SUMMARY:Passaic High School at Essex County Donald M. Payne Tech (Varsity
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7787021@big-north-conference
+UID:ds:2795:7609107@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T163000
 DTEND;TZID=America/New_York:20261208T183000
@@ -2012,7 +2012,7 @@ SUMMARY:Passaic High School vs Lyndhurst High School (Varsity Boys Boys B
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7787022@big-north-conference
+UID:ds:2795:7609138@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T163000
 DTEND;TZID=America/New_York:20261208T183000
@@ -2021,7 +2021,7 @@ SUMMARY:Passaic High School vs Lyndhurst High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7787023@big-north-conference
+UID:ds:2795:7609147@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T163000
 DTEND;TZID=America/New_York:20261208T183000
@@ -2147,7 +2147,7 @@ SUMMARY:Passaic High School at Livingston High School (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7754206@big-north-conference
+UID:ds:2795:7787199@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T173000
 DTEND;TZID=America/New_York:20261211T193000
@@ -2165,7 +2165,7 @@ SUMMARY:Passaic High School at Livingston High School (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7787206@big-north-conference
+UID:ds:2795:7754205@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T190000
 DTEND;TZID=America/New_York:20261211T210000
@@ -2201,21 +2201,21 @@ SUMMARY:Lakeland Regional High School vs Passaic High School (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Swimming - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7779578@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T110000
-DTEND;TZID=America/New_York:20261212T130000
-SUMMARY:Passaic High School at Lakeland Regional High School (Varsity Coe
- d Coed Swimming)
-DESCRIPTION:Varsity Coed Coed Swimming - Away - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2795:7753877@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T130000
 SUMMARY:Passaic High School at West Milford High School (Varsity Coed Coe
  d Swimming)
+DESCRIPTION:Varsity Coed Coed Swimming - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2795:7714030@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T130000
+SUMMARY:Passaic High School at Lakeland Regional High School (Varsity Coe
+ d Coed Swimming)
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
@@ -2479,16 +2479,16 @@ SUMMARY:Passaic High School at TBA NJ (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 10:03 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7823548@big-north-conference
+UID:ds:2795:7787857@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T103000
 DTEND;TZID=America/New_York:20261229T123000
-SUMMARY:Passaic High School at Weehawken High School (Varsity Girls Girls
+SUMMARY:Passaic High School vs Weehawken High School (Varsity Girls Girls
   Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 10:30 AM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7550542@big-north-conference
+UID:ds:2795:7787898@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T140000
@@ -2801,15 +2801,6 @@ SUMMARY:Passaic County Technical Institute vs Passaic High School (Junior
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7756647@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270113T161500
-DTEND;TZID=America/New_York:20270113T181500
-SUMMARY:Passaic High School vs Clifton High School (Middle School Boys Bo
- ys Basketball)
-DESCRIPTION:Middle School Boys Boys Basketball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2795:7756677@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T161500
@@ -2817,6 +2808,15 @@ DTEND;TZID=America/New_York:20270113T181500
 SUMMARY:Passaic High School at Clifton High School (Middle School Girls G
  irls Basketball)
 DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2795:7756647@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270113T161500
+DTEND;TZID=America/New_York:20270113T181500
+SUMMARY:Passaic High School vs Clifton High School (Middle School Boys Bo
+ ys Basketball)
+DESCRIPTION:Middle School Boys Boys Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2794:7803301@big-north-conference
@@ -3141,14 +3141,6 @@ SUMMARY:Passaic High School vs Dwight Morrow High School (Middle School B
 DESCRIPTION:Middle School Boys Boys Basketball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7803924@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270122T163000
-DTEND;TZID=America/New_York:20270122T183000
-SUMMARY:Passaic High School vs TBA NJ (Middle School Boys Boys Basketball)
-DESCRIPTION:Middle School Boys Boys Basketball - Home - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2795:7840190@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T163000
@@ -3165,6 +3157,14 @@ DTEND;TZID=America/New_York:20270122T183000
 SUMMARY:Passaic High School at TBA NJ (Middle School Girls Girls Basketba
  ll)
 DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2795:7803924@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270122T163000
+DTEND;TZID=America/New_York:20270122T183000
+SUMMARY:Passaic High School vs TBA NJ (Middle School Boys Boys Basketball)
+DESCRIPTION:Middle School Boys Boys Basketball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2795:7676698@big-north-conference
@@ -3203,7 +3203,7 @@ SUMMARY:Passaic High School at Ridgewood High School (Varsity Boys Boys B
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7804075@big-north-conference
+UID:ds:2795:7525331@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T161500
 DTEND;TZID=America/New_York:20270126T181500
@@ -3283,7 +3283,7 @@ SUMMARY:Passaic High School at Wood-Ridge High School (Middle School Girl
 DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7533313@big-north-conference
+UID:ds:2795:7789343@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T163000
 DTEND;TZID=America/New_York:20270129T183000
@@ -3292,7 +3292,7 @@ SUMMARY:Passaic High School vs Wood-Ridge High School (Middle School Boys
 DESCRIPTION:Middle School Boys Boys Basketball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7804283@big-north-conference
+UID:ds:2795:7755595@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T170000
 DTEND;TZID=America/New_York:20270129T190000
@@ -3301,7 +3301,7 @@ SUMMARY:Passaic High School at Pequannock Township High School (Varsity B
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7585554@big-north-conference
+UID:ds:2795:7795484@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T090000
 DTEND;TZID=America/New_York:20270130T110000
