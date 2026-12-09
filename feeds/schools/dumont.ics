@@ -551,7 +551,7 @@ SUMMARY:Dumont High School at Westwood Regional Sr High School (Varsity G
 DESCRIPTION:Varsity Girls Girls Cheerleading - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2595:7537041@big-north-conference
+UID:ds:2595:7518940@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T190000
 DTEND;TZID=America/New_York:20260918T210000
@@ -560,7 +560,7 @@ SUMMARY:Dumont High School at Westwood Regional Senior High School (Varsi
 DESCRIPTION:Varsity Boys Football - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2595:7518940@big-north-conference
+UID:ds:2595:7537041@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260918T190000
 DTEND;TZID=America/New_York:20260918T210000
@@ -2531,7 +2531,7 @@ SUMMARY:Bergenfield High School vs Dumont High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2534:7803406@big-north-conference
+UID:ds:2534:7546500@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T173000
 DTEND;TZID=America/New_York:20270114T193000
@@ -2630,6 +2630,15 @@ SUMMARY:Dumont High School vs River Dell Regional High School (Junior Var
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2595:7803722@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T190000
+DTEND;TZID=America/New_York:20270119T210000
+SUMMARY:Dumont High School at River Dell Regional High School (Varsity Gi
+ rls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2595:7593444@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T190000
@@ -2637,15 +2646,6 @@ DTEND;TZID=America/New_York:20270119T210000
 SUMMARY:Dumont High School vs River Dell Regional High School (Varsity Bo
  ys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2595:7594094@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T190000
-DTEND;TZID=America/New_York:20270119T210000
-SUMMARY:Dumont High School at River Dell Regional High School (Varsity Gi
- rls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2595:7668326@big-north-conference
@@ -2702,7 +2702,7 @@ SUMMARY:Pascack Hills High School at Dumont High School (Varsity Girls Gi
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2793:7653159@big-north-conference
+UID:ds:2793:7803833@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T161500
 DTEND;TZID=America/New_York:20270121T181500
@@ -3586,11 +3586,20 @@ SUMMARY:Dumont High School at Fort Lee High School (Junior Varsity Boys B
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2793:7849606@big-north-conference
+UID:ds:2595:7849606@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270406T161500
 DTEND;TZID=America/New_York:20270406T181500
-SUMMARY:Pascack Valley High School at Dumont High School (Varsity Girls S
+SUMMARY:Dumont High School vs Pascack Valley High School (Junior Varsity 
+ Girls Softball)
+DESCRIPTION:Junior Varsity Girls Softball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2595:7849609@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270406T161500
+DTEND;TZID=America/New_York:20270406T181500
+SUMMARY:Dumont High School at Pascack Valley High School (Varsity Girls S
  oftball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
@@ -3601,6 +3610,15 @@ DTSTART;TZID=America/New_York:20270407T161500
 DTEND;TZID=America/New_York:20270407T181500
 SUMMARY:Dumont High School at Fort Lee High School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2534:7849588@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270408T161500
+DTEND;TZID=America/New_York:20270408T181500
+SUMMARY:Bergenfield High School at Dumont High School (Varsity Girls Soft
+ ball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2595:7761142@big-north-conference
@@ -3656,13 +3674,13 @@ SUMMARY:Fort Lee High School vs Dumont High School (Varsity Coed Coed Tra
 DESCRIPTION:Varsity Coed Coed Track and Field - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2832:7849629@big-north-conference
+UID:ds:2595:7849629@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T161500
 DTEND;TZID=America/New_York:20270412T181500
-SUMMARY:Ridgefield Park High School at Dumont High School (Varsity Girls 
+SUMMARY:Dumont High School vs Ridgefield Park High School (Varsity Girls 
  Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
+DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2573:7848531@big-north-conference
@@ -3681,6 +3699,15 @@ DTEND;TZID=America/New_York:20270414T181500
 SUMMARY:Cliffside Park High School vs Dumont High School (Varsity Boys Ba
  seball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2595:7849654@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270414T161500
+DTEND;TZID=America/New_York:20270414T181500
+SUMMARY:Dumont High School at Dwight Morrow High School (Varsity Girls So
+ ftball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2595:7595588@big-north-conference
@@ -3718,22 +3745,30 @@ SUMMARY:Dumont High School at Cresskill High School (Varsity Boys Basebal
 DESCRIPTION:Varsity Boys Baseball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2939:7849712@big-north-conference
+UID:ds:2595:7849669@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270419T161500
-DTEND;TZID=America/New_York:20270419T181500
-SUMMARY:Westwood Regional Senior High School at Dumont High School (Varsi
- ty Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Dumont High School at TBD (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2939:7849715@big-north-conference
+UID:ds:2595:7849712@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270419T161500
 DTEND;TZID=America/New_York:20270419T181500
-SUMMARY:Westwood Regional Senior High School vs Dumont High School (Junio
+SUMMARY:Dumont High School vs Westwood Regional Senior High School (Varsi
+ ty Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2595:7849715@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270419T161500
+DTEND;TZID=America/New_York:20270419T181500
+SUMMARY:Dumont High School at Westwood Regional Senior High School (Junio
  r Varsity Girls Softball)
-DESCRIPTION:Junior Varsity Girls Softball - Home - 4:15 PM
+DESCRIPTION:Junior Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2595:7849109@big-north-conference
@@ -3743,6 +3778,24 @@ DTEND;TZID=America/New_York:20270420T181500
 SUMMARY:Dumont High School at Ridgefield Park High School (Varsity Boys B
  aseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2595:7849718@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270421T160000
+DTEND;TZID=America/New_York:20270421T180000
+SUMMARY:Dumont High School at Pascack Hills High School (Varsity Girls So
+ ftball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2595:7849719@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270421T160000
+DTEND;TZID=America/New_York:20270421T180000
+SUMMARY:Dumont High School vs Pascack Hills High School (Junior Varsity G
+ irls Softball)
+DESCRIPTION:Junior Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2595:7849116@big-north-conference
