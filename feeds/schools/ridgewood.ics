@@ -1157,15 +1157,6 @@ SUMMARY:Fair Lawn High School at Ridgewood High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2792:7511924@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260928T161500
-DTEND;TZID=America/New_York:20260928T181500
-SUMMARY:Pascack Hills High School vs Ridgewood High School (Varsity Girls
-  Girls Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2792:7511926@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260928T161500
@@ -1173,6 +1164,15 @@ DTEND;TZID=America/New_York:20260928T181500
 SUMMARY:Pascack Hills High School vs Ridgewood High School (Freshman Girl
  s Girls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2792:7511924@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260928T161500
+DTEND;TZID=America/New_York:20260928T181500
+SUMMARY:Pascack Hills High School vs Ridgewood High School (Varsity Girls
+  Girls Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2792:7511925@big-north-conference
@@ -1696,15 +1696,6 @@ SUMMARY:Academy of the Holy Angels at Ridgewood High School (Varsity Girl
 DESCRIPTION:Varsity Girls Gymnastics - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7591398@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261009T163000
-DTEND;TZID=America/New_York:20261009T183000
-SUMMARY:Ridgewood High School vs Roxbury High School (Varsity Girls Gymna
- stics)
-DESCRIPTION:Varsity Girls Gymnastics - Home - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2833:7662363@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261009T163000
@@ -1712,6 +1703,15 @@ DTEND;TZID=America/New_York:20261009T183000
 SUMMARY:Ridgewood High School at Roxbury High School (Freshman Girls Girl
  s Soccer)
 DESCRIPTION:Freshman Girls Girls Soccer - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2833:7591398@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261009T163000
+DTEND;TZID=America/New_York:20261009T183000
+SUMMARY:Ridgewood High School vs Roxbury High School (Varsity Girls Gymna
+ stics)
+DESCRIPTION:Varsity Girls Gymnastics - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2833:7422628@big-north-conference
@@ -1750,15 +1750,6 @@ SUMMARY:Bergenfield High School at Ridgewood High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Volleyball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43369:7474562@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261012T160000
-DTEND;TZID=America/New_York:20261012T180000
-SUMMARY:Academy of the Holy Angels at Ridgewood High School (Varsity Girl
- s Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:43369:7474563@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T160000
@@ -1766,6 +1757,15 @@ DTEND;TZID=America/New_York:20261012T180000
 SUMMARY:Academy of the Holy Angels vs Ridgewood High School (Junior Varsi
  ty Girls Girls Tennis)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:43369:7474562@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261012T160000
+DTEND;TZID=America/New_York:20261012T180000
+SUMMARY:Academy of the Holy Angels at Ridgewood High School (Varsity Girl
+ s Girls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2833:7422408@big-north-conference
@@ -2002,21 +2002,21 @@ SUMMARY:Clifton High School at Ridgewood High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Football - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7527563@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261019T170000
-DTEND;TZID=America/New_York:20261019T190000
-SUMMARY:Ridgewood High School vs Randolph High School (Varsity Girls Gymn
- astics)
-DESCRIPTION:Varsity Girls Gymnastics - Home - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2833:7603493@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261019T170000
 DTEND;TZID=America/New_York:20261019T190000
 SUMMARY:Ridgewood High School vs Morris Catholic High School (Varsity Gir
  ls Gymnastics)
+DESCRIPTION:Varsity Girls Gymnastics - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2833:7527563@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261019T170000
+DTEND;TZID=America/New_York:20261019T190000
+SUMMARY:Ridgewood High School vs Randolph High School (Varsity Girls Gymn
+ astics)
 DESCRIPTION:Varsity Girls Gymnastics - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -3152,15 +3152,6 @@ SUMMARY:Ridgewood High School vs Saint Joseph Regional High School (Varsi
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7525381@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T161500
-DTEND;TZID=America/New_York:20261222T181500
-SUMMARY:Passaic County Technical Institute at Ridgewood High School (Fres
- hman Girls Girls Basketball)
-DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2794:7802446@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T161500
@@ -3168,6 +3159,15 @@ DTEND;TZID=America/New_York:20261222T181500
 SUMMARY:Passaic County Technical Institute vs Ridgewood High School (Boys
   (9) Basketball)
 DESCRIPTION:Boys (9) Basketball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2794:7525381@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T161500
+DTEND;TZID=America/New_York:20261222T181500
+SUMMARY:Passaic County Technical Institute at Ridgewood High School (Fres
+ hman Girls Girls Basketball)
+DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2794:7530043@big-north-conference
@@ -3188,7 +3188,7 @@ SUMMARY:Ridgewood High School vs Passaic County Technical Institute (Girl
 DESCRIPTION:Girls (9) Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7775480@big-north-conference
+UID:ds:2794:7802493@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T193000
@@ -3357,7 +3357,7 @@ SUMMARY:Ridgewood High School vs TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2613:7847901@big-north-conference
+UID:ds:2613:7827954@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270103T201500
 DTEND;TZID=America/New_York:20270103T221500
@@ -3384,7 +3384,7 @@ SUMMARY:Fair Lawn High School at Ridgewood High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2613:7525303@big-north-conference
+UID:ds:2613:7802748@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T161500
 DTEND;TZID=America/New_York:20270105T181500
@@ -3393,7 +3393,7 @@ SUMMARY:Fair Lawn High School at Ridgewood High School (Freshman Boys Boy
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2613:7802763@big-north-conference
+UID:ds:2613:7733445@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T161500
 DTEND;TZID=America/New_York:20270105T181500
@@ -3429,7 +3429,7 @@ SUMMARY:Fair Lawn High School at Ridgewood High School (Junior Varsity Bo
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2613:7733444@big-north-conference
+UID:ds:2613:7802803@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T173000
 DTEND;TZID=America/New_York:20270105T193000
@@ -3447,7 +3447,7 @@ SUMMARY:Fair Lawn High School vs Ridgewood High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7756735@big-north-conference
+UID:ds:2833:7788084@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T191500
 DTEND;TZID=America/New_York:20270105T211500
@@ -3519,7 +3519,7 @@ SUMMARY:Hackensack High School at Ridgewood High School (Freshman Boys Bo
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7525318@big-north-conference
+UID:ds:2833:7802906@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T161500
 DTEND;TZID=America/New_York:20270107T181500
@@ -3564,7 +3564,7 @@ SUMMARY:Mahwah High School vs Ridgewood High School (Varsity Coed Coed Bo
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7803006@big-north-conference
+UID:ds:2833:7701204@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T160000
 DTEND;TZID=America/New_York:20270108T180000
@@ -3662,7 +3662,7 @@ SUMMARY:Indian Hills High School vs Ridgewood High School (Varsity Coed C
 DESCRIPTION:Varsity Coed Coed Ice Hockey - Home - 6:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7655777@big-north-conference
+UID:ds:2823:7803114@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270110T184500
 DTEND;TZID=America/New_York:20270110T204500
@@ -3725,7 +3725,7 @@ SUMMARY:Lakeland Regional High School vs Ridgewood High School (Varsity B
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2689:7735060@big-north-conference
+UID:ds:2689:7803138@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T160000
 DTEND;TZID=America/New_York:20270111T180000
@@ -4272,14 +4272,6 @@ SUMMARY:Pascack Hills High School at Ridgewood High School (Freshman Girl
 DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7525326@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T161500
-DTEND;TZID=America/New_York:20270121T181500
-SUMMARY:Ridgewood High School vs Tenafly High School (Boys (9) Basketball)
-DESCRIPTION:Boys (9) Basketball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2833:7779476@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T161500
@@ -4296,6 +4288,14 @@ DTEND;TZID=America/New_York:20270121T181500
 SUMMARY:Ridgewood High School at Tenafly High School (Varsity Girls Girls
   Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2833:7525326@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T161500
+DTEND;TZID=America/New_York:20270121T181500
+SUMMARY:Ridgewood High School vs Tenafly High School (Boys (9) Basketball)
+DESCRIPTION:Boys (9) Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2890:7803823@big-north-conference
@@ -4343,7 +4343,7 @@ SUMMARY:Ridgewood High School at West Essex High School (Junior Varsity B
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7789005@big-north-conference
+UID:ds:2833:7789004@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T171500
 DTEND;TZID=America/New_York:20270122T191500
@@ -4487,7 +4487,7 @@ SUMMARY:Passaic High School at Ridgewood High School (Varsity Boys Boys B
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7804075@big-north-conference
+UID:ds:2795:7525331@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T161500
 DTEND;TZID=America/New_York:20270126T181500
@@ -4558,7 +4558,7 @@ SUMMARY:Ramapo High School vs Ridgewood High School (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7804267@big-north-conference
+UID:ds:2833:7672558@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T160000
 DTEND;TZID=America/New_York:20270129T180000
@@ -4567,7 +4567,7 @@ SUMMARY:Ridgewood High School at Ramapo High School (Varsity Boys Boys Bo
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7789349@big-north-conference
+UID:ds:2833:7789350@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T171500
 DTEND;TZID=America/New_York:20270129T191500
@@ -4576,7 +4576,7 @@ SUMMARY:Ridgewood High School at Glen Rock/Ridgewood (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7704040@big-north-conference
+UID:ds:2833:7804311@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T090000
 DTEND;TZID=America/New_York:20270130T110000
