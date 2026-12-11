@@ -2182,15 +2182,6 @@ SUMMARY:John F. Kennedy High School vs Passaic County Technical Institute
 DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2676:7515821@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261021T161500
-DTEND;TZID=America/New_York:20261021T181500
-SUMMARY:John F. Kennedy High School at Passaic County Technical Institute
-  (Varsity Girls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2676:7532856@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261021T161500
@@ -2198,6 +2189,15 @@ DTEND;TZID=America/New_York:20261021T181500
 SUMMARY:John F. Kennedy High School vs Passaic County Technical Institute
   (Junior Varsity Boys Boys Soccer)
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2676:7515821@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261021T161500
+DTEND;TZID=America/New_York:20261021T181500
+SUMMARY:John F. Kennedy High School at Passaic County Technical Institute
+  (Varsity Girls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2794:7560020@big-north-conference
@@ -2812,15 +2812,6 @@ SUMMARY:Bergenfield High School at Passaic County Technical Institute (Fr
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7801741@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T161500
-DTEND;TZID=America/New_York:20261209T181500
-SUMMARY:Passaic County Technical Institute at Westwood Regional Senior Hi
- gh School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2794:7530658@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T161500
@@ -2828,6 +2819,15 @@ DTEND;TZID=America/New_York:20261209T181500
 SUMMARY:Passaic County Technical Institute vs Bergenfield High School (Bo
  ys (9) Basketball)
 DESCRIPTION:Boys (9) Basketball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2794:7801741@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T161500
+DTEND;TZID=America/New_York:20261209T181500
+SUMMARY:Passaic County Technical Institute at Westwood Regional Senior Hi
+ gh School (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2794:7768692@big-north-conference
@@ -2911,7 +2911,7 @@ SUMMARY:Northern Highlands Regional High School vs Passaic County Technic
 DESCRIPTION:Varsity Coed Coed Fencing - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7590388@big-north-conference
+UID:ds:2794:7801860@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T200000
 DTEND;TZID=America/New_York:20261211T220000
@@ -2920,7 +2920,7 @@ SUMMARY:Passaic County Technical Institute at Ramapo High School (Varsity
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 8:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7647365@big-north-conference
+UID:ds:2794:7801880@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T110000
@@ -3262,7 +3262,7 @@ SUMMARY:Passaic County Technical Institute at Scotch Plains-Fanwood High
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7677615@big-north-conference
+UID:ds:2794:7802355@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261220T180000
 DTEND;TZID=America/New_York:20261220T200000
@@ -3298,7 +3298,7 @@ SUMMARY:Passaic County Technical Institute vs Paramus Catholic High Schoo
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7706875@big-north-conference
+UID:ds:2794:7802372@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T160000
 DTEND;TZID=America/New_York:20261221T180000
@@ -3343,15 +3343,6 @@ SUMMARY:Pascack Valley High School at Passaic County Technical Institute
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7525381@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T161500
-DTEND;TZID=America/New_York:20261222T181500
-SUMMARY:Passaic County Technical Institute at Ridgewood High School (Fres
- hman Girls Girls Basketball)
-DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2794:7802446@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T161500
@@ -3359,6 +3350,15 @@ DTEND;TZID=America/New_York:20261222T181500
 SUMMARY:Passaic County Technical Institute vs Ridgewood High School (Boys
   (9) Basketball)
 DESCRIPTION:Boys (9) Basketball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2794:7525381@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T161500
+DTEND;TZID=America/New_York:20261222T181500
+SUMMARY:Passaic County Technical Institute at Ridgewood High School (Fres
+ hman Girls Girls Basketball)
+DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2794:7530043@big-north-conference
