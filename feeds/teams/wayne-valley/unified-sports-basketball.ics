@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AthlitIQ//Big North Conference//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Big North Conference — Wayne Valley High School Unified Spor
+ ts Basketball
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ds:2926:7853992@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T150000
+DTEND;TZID=America/New_York:20270107T170000
+SUMMARY:Wayne Valley High School vs Bloomfield High School (Varsity Coed 
+ Unified Sports Basketball)
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2926:7854048@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T100000
+DTEND;TZID=America/New_York:20270112T120000
+SUMMARY:Wayne Valley High School at Pompton Lakes High School (Varsity Co
+ ed Unified Sports Basketball)
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2926:7854133@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270115T150000
+DTEND;TZID=America/New_York:20270115T170000
+SUMMARY:Wayne Valley High School at Butler High School (Varsity Coed Unif
+ ied Sports Basketball)
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2926:7854046@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T143000
+DTEND;TZID=America/New_York:20270201T163000
+SUMMARY:Wayne Valley High School at Clifton High School (Varsity Coed Uni
+ fied Sports Basketball)
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 2:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2925:7854099@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270202T150000
+DTEND;TZID=America/New_York:20270202T170000
+SUMMARY:Wayne Hills High School at Wayne Valley High School (Varsity Coed
+  Unified Sports Basketball)
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2925:7854104@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270211T150000
+DTEND;TZID=America/New_York:20270211T170000
+SUMMARY:Wayne Hills High School vs Wayne Valley High School (Varsity Coed
+  Unified Sports Basketball)
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2926:7854109@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270225T150000
+DTEND;TZID=America/New_York:20270225T170000
+SUMMARY:Wayne Valley High School vs Pompton Lakes High School (Varsity Co
+ ed Unified Sports Basketball)
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2926:7854119@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270301T150000
+DTEND;TZID=America/New_York:20270301T170000
+SUMMARY:Wayne Valley High School vs Clifton High School (Varsity Coed Uni
+ fied Sports Basketball)
+DESCRIPTION:Varsity Coed Unified Sports Basketball - Home - 3:00 PM
+END:VEVENT
+END:VCALENDAR

@@ -743,15 +743,6 @@ SUMMARY:Hackensack High School vs Paramus Catholic High School (Varsity G
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2670:7511127@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261006T161500
-DTEND;TZID=America/New_York:20261006T181500
-SUMMARY:Indian Hills High School vs Paramus Catholic High School (Varsity
-  Girls Girls Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2670:7515185@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261006T161500
@@ -759,6 +750,15 @@ DTEND;TZID=America/New_York:20261006T181500
 SUMMARY:Indian Hills High School at Paramus Catholic High School (Freshma
  n Girls Girls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2670:7511127@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261006T161500
+DTEND;TZID=America/New_York:20261006T181500
+SUMMARY:Indian Hills High School vs Paramus Catholic High School (Varsity
+  Girls Girls Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2787:7538497@big-north-conference
@@ -1391,7 +1391,7 @@ SUMMARY:Paramus Catholic High School vs Paterson Charter School Of Scienc
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2787:7683339@big-north-conference
+UID:ds:2787:7801906@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T130000
@@ -1427,7 +1427,7 @@ SUMMARY:Indian Hills High School vs Paramus Catholic High School (Varsity
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2787:7735244@big-north-conference
+UID:ds:2787:7801997@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T190000
 DTEND;TZID=America/New_York:20261214T210000
@@ -1461,6 +1461,15 @@ DTEND;TZID=America/New_York:20261215T183000
 SUMMARY:Paramus Catholic High School vs Christian Brothers Academy (Fresh
  man Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2787:7853960@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T173000
+DTEND;TZID=America/New_York:20261215T193000
+SUMMARY:Paramus Catholic High School at West Orange High School (Junior V
+ arsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2787:7792474@big-north-conference
@@ -1562,7 +1571,7 @@ SUMMARY:Paramus Catholic High School at Pascack Valley High School (Junio
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2787:7707496@big-north-conference
+UID:ds:2787:7802301@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T110000
 DTEND;TZID=America/New_York:20261219T130000
@@ -1571,7 +1580,7 @@ SUMMARY:Paramus Catholic High School vs Passaic High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2787:7707579@big-north-conference
+UID:ds:2787:7802302@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T110000
 DTEND;TZID=America/New_York:20261219T130000
@@ -1670,6 +1679,15 @@ SUMMARY:Bergenfield High School at Paramus Catholic High School (Varsity
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2787:7802539@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261223T150000
+DTEND;TZID=America/New_York:20261223T170000
+SUMMARY:Paramus Catholic High School at Passaic County Technical Institut
+ e (Varsity Girls Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2787:7648448@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T160000
@@ -1688,7 +1706,7 @@ SUMMARY:Paramus Catholic High School vs Wayne Hills High School (Varsity
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2787:7802539@big-north-conference
+UID:ds:2787:7739166@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T190000
@@ -1697,7 +1715,7 @@ SUMMARY:Paramus Catholic High School at Passaic County Technical Institut
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2787:7696251@big-north-conference
+UID:ds:2787:7802652@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T200000
@@ -1859,7 +1877,7 @@ SUMMARY:Paramus Catholic High School at Bayonne High School (Varsity Girl
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2787:7803067@big-north-conference
+UID:ds:2787:7803069@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T100100
 DTEND;TZID=America/New_York:20270109T120100
@@ -2291,7 +2309,7 @@ SUMMARY:Dumont High School at Paramus Catholic High School (Junior Varsit
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2595:7804152@big-north-conference
+UID:ds:2595:7683962@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T190000
 DTEND;TZID=America/New_York:20270126T210000
@@ -2300,7 +2318,7 @@ SUMMARY:Dumont High School at Paramus Catholic High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2595:7684137@big-north-conference
+UID:ds:2595:7804155@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T191500
 DTEND;TZID=America/New_York:20270126T211500
