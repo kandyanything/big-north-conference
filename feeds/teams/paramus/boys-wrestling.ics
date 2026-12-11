@@ -23,7 +23,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2788:7776348@big-north-conference
+UID:ds:2788:7801586@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261205T100000
 DTEND;TZID=America/New_York:20261205T120000
@@ -338,15 +338,6 @@ SUMMARY:Paramus High School vs Northern Valley Regional High (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2534:7508913@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:Bergenfield High School vs Paramus High School (Junior Varsity Bo
- ys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2534:7804308@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270130
@@ -356,7 +347,16 @@ SUMMARY:Bergenfield High School vs Paramus High School (Junior Varsity Bo
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2788:7804308@big-north-conference
+UID:ds:2534:7508913@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Bergenfield High School vs Paramus High School (Junior Varsity Bo
+ ys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2788:7508913@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -365,7 +365,7 @@ SUMMARY:Paramus High School at Bergenfield High School (Junior Varsity Bo
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2788:7508913@big-north-conference
+UID:ds:2788:7804308@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
