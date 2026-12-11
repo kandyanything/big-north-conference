@@ -80,11 +80,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:2676:7852469@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270118T070000
-DTEND;TZID=America/New_York:20270118T090000
+DTSTART;TZID=America/New_York:20270118T090000
+DTEND;TZID=America/New_York:20270118T110000
 SUMMARY:John F. Kennedy High School vs Passaic County Technical Institute
   (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 7:00 AM
+DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2676:7789274@big-north-conference
@@ -112,5 +112,14 @@ DTEND;TZID=America/New_York:20270130T110000
 SUMMARY:John F. Kennedy High School vs Linden High School (Varsity Boys B
  oys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2676:7852933@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T160900
+DTEND;TZID=America/New_York:20270201T180900
+SUMMARY:John F. Kennedy High School at Abraham Clark HS (Varsity Boys Boy
+ s Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 4:09 PM
 END:VEVENT
 END:VCALENDAR
