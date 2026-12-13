@@ -1262,21 +1262,21 @@ SUMMARY:Passaic County Technical Institute at Indian Hills High School (V
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7635038@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261218T183000
-DTEND;TZID=America/New_York:20261218T203000
-SUMMARY:Passaic County Technical Institute vs Ramsey High School (Varsity
-  Boys Boys Ice Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 6:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2794:7781009@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T183000
 DTEND;TZID=America/New_York:20261218T203000
 SUMMARY:Passaic County Technical Institute vs Tenafly High School (Varsit
  y Boys Boys Ice Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2794:7635038@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T183000
+DTEND;TZID=America/New_York:20261218T203000
+SUMMARY:Passaic County Technical Institute vs Ramsey High School (Varsity
+  Boys Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1584,15 +1584,6 @@ SUMMARY:Bergen Catholic High School at Iona Preparatory School (Junior Va
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7843204@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T183000
-DTEND;TZID=America/New_York:20261222T203000
-SUMMARY:Passaic County Technical Institute at Scotch Plains-Fanwood High 
- School (Junior Varsity Boys Boys Ice Hockey)
-DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 6:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2794:7781010@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T183000
@@ -1600,6 +1591,15 @@ DTEND;TZID=America/New_York:20261222T203000
 SUMMARY:Passaic County Technical Institute vs Tenafly High School (Varsit
  y Boys Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2794:7843204@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T183000
+DTEND;TZID=America/New_York:20261222T203000
+SUMMARY:Passaic County Technical Institute at Scotch Plains-Fanwood High 
+ School (Junior Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2834:7826581@big-north-conference
@@ -2613,7 +2613,7 @@ SUMMARY:Mahwah High School at Passaic County Technical Institute (Varsity
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2788:7734278@big-north-conference
+UID:ds:2788:7803109@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270110T160000
 DTEND;TZID=America/New_York:20270110T180000
@@ -2649,7 +2649,7 @@ SUMMARY:River Dell Regional High School at Wayne Hockey (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2925:7803111@big-north-conference
+UID:ds:2925:7803112@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270110T180000
 DTEND;TZID=America/New_York:20270110T200000
@@ -2667,7 +2667,7 @@ SUMMARY:Wayne Valley High School at Wayne Hockey (Varsity Boys Boys Ice H
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7803114@big-north-conference
+UID:ds:2823:7655777@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270110T184500
 DTEND;TZID=America/New_York:20270110T204500
@@ -2712,7 +2712,7 @@ SUMMARY:Passaic County Technical Institute at River Dell Regional High Sc
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7587227@big-north-conference
+UID:ds:2770:7803171@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T183000
 DTEND;TZID=America/New_York:20270111T203000
@@ -3349,7 +3349,7 @@ SUMMARY:Passaic County Technical Institute at South Brunswick High School
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2771:7698810@big-north-conference
+UID:ds:2771:7803749@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T160000
 DTEND;TZID=America/New_York:20270120T180000
@@ -3430,7 +3430,7 @@ SUMMARY:Don Bosco Prep vs Gloucester Catholic High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2574:7803913@big-north-conference
+UID:ds:2574:7739947@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T160000
 DTEND;TZID=America/New_York:20270122T180000
@@ -3618,7 +3618,7 @@ SUMMARY:Ramsey High School at Fair Lawn High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 7:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2822:7590407@big-north-conference
+UID:ds:2822:7804020@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270124T194500
 DTEND;TZID=America/New_York:20270124T214500
@@ -3689,6 +3689,15 @@ SUMMARY:Ridgewood High School vs Wayne Hockey (Varsity Boys Boys Ice Hock
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2925:7804013@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Wayne Hills High School at Ridgewood High School (Varsity Boys Bo
+ ys Ice Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2925:7651618@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270124
@@ -3699,15 +3708,6 @@ DESCRIPTION:Varsity Boys Boys Ice Hockey - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2925:7804012@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-SUMMARY:Wayne Hills High School at Ridgewood High School (Varsity Boys Bo
- ys Ice Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2925:7804013@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -3878,7 +3878,7 @@ SUMMARY:Northern Valley Regional HS - Demarest at Northern Valley Old Tap
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2772:7804167@big-north-conference
+UID:ds:2772:7804166@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T160000
 DTEND;TZID=America/New_York:20270127T180000
@@ -4058,7 +4058,7 @@ SUMMARY:Mahwah High School at Ramapo High School (Varsity Boys Boys Ice H
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2788:7804300@big-north-conference
+UID:ds:2788:7590408@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T190000
 DTEND;TZID=America/New_York:20270129T210000
