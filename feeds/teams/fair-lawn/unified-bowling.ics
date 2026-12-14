@@ -23,13 +23,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2613:7776521@big-north-conference
+UID:ds:2613:7786997@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T160000
 DTEND;TZID=America/New_York:20261208T180000
 SUMMARY:Fair Lawn High School vs New Milford High School (Varsity Coed Un
  ified Bowling)
 DESCRIPTION:Varsity Coed Unified Bowling - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2613:7858535@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T160000
+DTEND;TZID=America/New_York:20261215T180000
+SUMMARY:Fair Lawn High School at North Arlington High School (Varsity Coe
+ d Unified Bowling)
+DESCRIPTION:Varsity Coed Unified Bowling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2613:7776586@big-north-conference
@@ -56,6 +65,15 @@ DTSTART;TZID=America/New_York:20270115T160000
 DTEND;TZID=America/New_York:20270115T180000
 SUMMARY:Fair Lawn High School at Ramsey High School (Varsity Coed Unified
   Bowling)
+DESCRIPTION:Varsity Coed Unified Bowling - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2613:7858573@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270120T160000
+DTEND;TZID=America/New_York:20270120T180000
+SUMMARY:Fair Lawn High School at North Arlington High School (Varsity Coe
+ d Unified Bowling)
 DESCRIPTION:Varsity Coed Unified Bowling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
