@@ -346,15 +346,6 @@ SUMMARY:Northern Highlands Regional High School at Passaic County Technic
 DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2771:7516535@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260902T161500
-DTEND;TZID=America/New_York:20260902T181500
-SUMMARY:Northern Valley Regional HS - Demarest at Passaic County Technica
- l Institute (Varsity Girls Field Hockey)
-DESCRIPTION:Varsity Girls Field Hockey - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2771:7516536@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260902T161500
@@ -362,6 +353,15 @@ DTEND;TZID=America/New_York:20260902T181500
 SUMMARY:Northern Valley Regional HS - Demarest at Passaic County Technica
  l Institute (Junior Varsity Girls Field Hockey)
 DESCRIPTION:Junior Varsity Girls Field Hockey - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2771:7516535@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260902T161500
+DTEND;TZID=America/New_York:20260902T181500
+SUMMARY:Northern Valley Regional HS - Demarest at Passaic County Technica
+ l Institute (Varsity Girls Field Hockey)
+DESCRIPTION:Varsity Girls Field Hockey - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2794:7516535@big-north-conference
@@ -1768,15 +1768,6 @@ SUMMARY:Eastside High School vs Passaic County Technical Institute (Varsi
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7515089@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261009T161500
-DTEND;TZID=America/New_York:20261009T181500
-SUMMARY:Passaic County Technical Institute vs West Orange High School (Va
- rsity Girls Girls Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2794:7678603@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261009T161500
@@ -1784,6 +1775,15 @@ DTEND;TZID=America/New_York:20261009T181500
 SUMMARY:Passaic County Technical Institute at West Milford High School (V
  arsity Girls Field Hockey)
 DESCRIPTION:Varsity Girls Field Hockey - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2794:7515089@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261009T161500
+DTEND;TZID=America/New_York:20261009T181500
+SUMMARY:Passaic County Technical Institute vs West Orange High School (Va
+ rsity Girls Girls Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2794:7658908@big-north-conference
@@ -2596,7 +2596,7 @@ SUMMARY:Passaic County Technical Institute at Kinnelon High School (Varsi
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7670775@big-north-conference
+UID:ds:32754:7801515@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261201T161500
 DTEND;TZID=America/New_York:20261201T181500
@@ -3480,15 +3480,6 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:2794:7802628@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261229T192000
-DTEND;TZID=America/New_York:20261229T212000
-SUMMARY:Passaic County Technical Institute vs Ramapo High School (Varsity
-  Boys Boys Ice Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 7:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2794:7677578@big-north-conference
-DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T193000
 DTEND;TZID=America/New_York:20261229T213000
 SUMMARY:Passaic County Technical Institute vs Ramapo High School (Varsity
@@ -4099,7 +4090,7 @@ SUMMARY:Passaic County Technical Institute vs Wayne Valley High School (V
 DESCRIPTION:Varsity Coed Coed Fencing - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2926:7640190@big-north-conference
+UID:ds:2926:7803291@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T161500
 DTEND;TZID=America/New_York:20270113T181500
@@ -4981,21 +4972,21 @@ SUMMARY:Paramus High School at Passaic County Technical Institute (Junior
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2794:7827004@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270130T203000
-DTEND;TZID=America/New_York:20270130T223000
-SUMMARY:Passaic County Technical Institute vs Lyndhurst High School (Juni
- or Varsity Boys Boys Ice Hockey)
-DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 8:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2794:7825084@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T203000
 DTEND;TZID=America/New_York:20270130T223000
 SUMMARY:Passaic County Technical Institute vs Paramus/Mahwah/Lyndhurst (J
  unior Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 8:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2794:7827004@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270130T203000
+DTEND;TZID=America/New_York:20270130T223000
+SUMMARY:Passaic County Technical Institute vs Lyndhurst High School (Juni
+ or Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -5132,6 +5123,24 @@ DTEND;TZID=America/New_York:20270204T181500
 SUMMARY:Ramapo High School at Passaic County Technical Institute (Varsity
   Girls Girls Fencing)
 DESCRIPTION:Varsity Girls Girls Fencing - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2794:7861307@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T163000
+DTEND;TZID=America/New_York:20270204T183000
+SUMMARY:Passaic County Technical Institute at Ridgewood High School (Fres
+ hman Girls Girls Basketball)
+DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2833:7861307@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T163000
+DTEND;TZID=America/New_York:20270204T183000
+SUMMARY:Ridgewood High School vs Passaic County Technical Institute (Girl
+ s (9) Basketball)
+DESCRIPTION:Girls (9) Basketball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2574:7530118@big-north-conference
