@@ -680,6 +680,15 @@ SUMMARY:Ridgefield Park High School at Westwood Regional Senior High Scho
 DESCRIPTION:Varsity Girls Girls Volleyball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2792:7658540@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260930T161500
+DTEND;TZID=America/New_York:20260930T181500
+SUMMARY:Pascack Hills High School at Ridgefield Park High School (Varsity
+  Girls Girls Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2792:7458923@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T161500
@@ -689,13 +698,13 @@ SUMMARY:Pascack Hills High School at Ridgefield Park High School (Varsity
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2792:7658540@big-north-conference
+UID:ds:2832:7660177@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T161500
 DTEND;TZID=America/New_York:20260930T181500
-SUMMARY:Pascack Hills High School at Ridgefield Park High School (Varsity
-  Girls Girls Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:15 PM
+SUMMARY:Ridgefield Park High School vs Leonia High School (Middle School 
+ Coed Coed Cross Country)
+DESCRIPTION:Middle School Coed Coed Cross Country - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2832:7496758@big-north-conference
@@ -714,15 +723,6 @@ DTEND;TZID=America/New_York:20260930T181500
 SUMMARY:Ridgefield Park High School at Teaneck Community Charter School (
  Middle School Girls Girls Volleyball)
 DESCRIPTION:Middle School Girls Girls Volleyball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2832:7660177@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260930T161500
-DTEND;TZID=America/New_York:20260930T181500
-SUMMARY:Ridgefield Park High School vs Leonia High School (Middle School 
- Coed Coed Cross Country)
-DESCRIPTION:Middle School Coed Coed Cross Country - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2792:7457017@big-north-conference
@@ -869,15 +869,6 @@ SUMMARY:Ridgefield Park High School vs Teaneck High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2832:7458815@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261006T173000
-DTEND;TZID=America/New_York:20261006T193000
-SUMMARY:Ridgefield Park High School vs Teaneck High School (Junior Varsit
- y Girls Girls Volleyball)
-DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2832:7423566@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261006T173000
@@ -885,6 +876,15 @@ DTEND;TZID=America/New_York:20261006T193000
 SUMMARY:Ridgefield Park High School vs Teaneck High School (Freshman Girl
  s Girls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2832:7458815@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261006T173000
+DTEND;TZID=America/New_York:20261006T193000
+SUMMARY:Ridgefield Park High School vs Teaneck High School (Junior Varsit
+ y Girls Girls Volleyball)
+DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2888:7423566@big-north-conference
@@ -1391,7 +1391,7 @@ SUMMARY:Bergenfield High School at Ridgefield Park High School (Varsity C
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2595:7666192@big-north-conference
+UID:ds:2595:7801525@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261202T160000
 DTEND;TZID=America/New_York:20261202T180000
@@ -1733,13 +1733,13 @@ SUMMARY:Paramus High School vs Ridgefield Park High School (Junior Varsit
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2788:7479528@big-north-conference
+UID:ds:2788:7802251@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T090000
 DTEND;TZID=America/New_York:20261219T110000
-SUMMARY:Paramus High School at Ridgefield Park High School (Freshman Boys
+SUMMARY:Paramus High School vs Ridgefield Park High School (Freshman Boys
   Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 9:00 AM
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2788:7442106@big-north-conference
@@ -1805,7 +1805,7 @@ SUMMARY:Lakeland Regional High School vs Ridgefield Park High School (Var
 DESCRIPTION:Varsity Girls Girls Wrestling - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2689:7802398@big-north-conference
+UID:ds:2689:7754004@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T180000
 DTEND;TZID=America/New_York:20261221T200000
@@ -2012,7 +2012,7 @@ SUMMARY:Fort Lee High School vs Ridgefield Park High School (Junior Varsi
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2616:7802864@big-north-conference
+UID:ds:2616:7505946@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T210000
@@ -2507,7 +2507,7 @@ SUMMARY:Ramsey High School vs Ridgefield Park High School (Junior Varsity
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7479435@big-north-conference
+UID:ds:2823:7804136@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T174500
 DTEND;TZID=America/New_York:20270126T194500
@@ -2552,7 +2552,7 @@ SUMMARY:Dwight Morrow High School vs Ridgefield Park High School (Junior
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2597:7804206@big-north-conference
+UID:ds:2597:7753997@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T180000
 DTEND;TZID=America/New_York:20270127T200000
