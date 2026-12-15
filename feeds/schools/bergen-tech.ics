@@ -338,15 +338,6 @@ SUMMARY:Bergen County Technical High School at Northern Valley Regional H
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2771:7527373@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260903T161500
-DTEND;TZID=America/New_York:20260903T181500
-SUMMARY:Northern Valley Regional HS - Demarest vs Bergen County Technical
-  High School (Junior Varsity Girls Girls Tennis)
-DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2771:7527372@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260903T161500
@@ -354,6 +345,15 @@ DTEND;TZID=America/New_York:20260903T181500
 SUMMARY:Northern Valley Regional HS - Demarest at Bergen County Technical
   High School (Varsity Girls Girls Tennis)
 DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2771:7527373@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260903T161500
+DTEND;TZID=America/New_York:20260903T181500
+SUMMARY:Northern Valley Regional HS - Demarest vs Bergen County Technical
+  High School (Junior Varsity Girls Girls Tennis)
+DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:32754:7458823@big-north-conference
@@ -2371,7 +2371,7 @@ SUMMARY:Bergen County Technical High School at Tenafly High School (Junio
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7802411@big-north-conference
+UID:ds:32754:7774089@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T144500
 DTEND;TZID=America/New_York:20261222T164500
@@ -2659,7 +2659,7 @@ SUMMARY:Bergen County Technical High School at Cliffside Park High School
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7803070@big-north-conference
+UID:ds:32754:7476260@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T103000
 DTEND;TZID=America/New_York:20270109T123000
@@ -2713,15 +2713,6 @@ SUMMARY:Bergen County Technical High School vs Clifton High School (Fresh
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7642127@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T163000
-DTEND;TZID=America/New_York:20270112T183000
-SUMMARY:Bergen County Technical High School at Clifton High School (Varsi
- ty Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:32754:7651743@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T163000
@@ -2729,6 +2720,15 @@ DTEND;TZID=America/New_York:20270112T183000
 SUMMARY:Bergen County Technical High School vs Clifton High School (Varsi
  ty Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:32754:7803221@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T163000
+DTEND;TZID=America/New_York:20270112T183000
+SUMMARY:Bergen County Technical High School at Clifton High School (Varsi
+ ty Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:32754:7651744@big-north-conference
@@ -2758,7 +2758,7 @@ SUMMARY:Academy of the Holy Angels vs Bergen County Technical High School
 DESCRIPTION:Varsity Girls Girls Fencing - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7671608@big-north-conference
+UID:ds:32754:7803293@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T161500
 DTEND;TZID=America/New_York:20270113T181500
@@ -2785,7 +2785,7 @@ SUMMARY:Bergen County Technical High School at John F. Kennedy High Schoo
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7642142@big-north-conference
+UID:ds:32754:7803383@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T163000
 DTEND;TZID=America/New_York:20270114T183000
@@ -3028,7 +3028,7 @@ SUMMARY:Bergen County Technical High School at Hackensack High School (Va
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7666360@big-north-conference
+UID:ds:32754:7803919@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T161500
 DTEND;TZID=America/New_York:20270122T181500
@@ -3046,7 +3046,7 @@ SUMMARY:Bergen County Technical High School vs West Milford High School (
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7680866@big-north-conference
+UID:ds:32754:7803982@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T110000
 DTEND;TZID=America/New_York:20270123T130000
@@ -3073,6 +3073,15 @@ SUMMARY:Bergen County Technical High School at Butler High School (Varsit
 DESCRIPTION:Varsity Girls Girls Fencing - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:32754:7643536@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270125T163000
+DTEND;TZID=America/New_York:20270125T183000
+SUMMARY:Bergen County Technical High School vs Elmwood Park Memorial High
+  School (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:32754:7659712@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T163000
@@ -3080,15 +3089,6 @@ DTEND;TZID=America/New_York:20270125T183000
 SUMMARY:Bergen County Technical High School at Butler High School (Varsit
  y Boys Boys Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:32754:7789134@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270125T163000
-DTEND;TZID=America/New_York:20270125T183000
-SUMMARY:Bergen County Technical High School vs Elmwood Park Memorial High
-  School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:43369:7671643@big-north-conference
