@@ -24,6 +24,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ds:2595:7863854@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T130000
+SUMMARY:Dumont High School at TBD (Varsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2595:7863862@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Dumont High School at TBD (Varsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Away
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2595:7837679@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270201T180000
@@ -40,5 +56,21 @@ DTEND;TZID=America/New_York:20270201T200000
 SUMMARY:Northern Valley Regional HS - Old Tappan at Dumont High School (V
  arsity Girls Girls Competition Cheer)
 DESCRIPTION:Varsity Girls Girls Competition Cheer - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2595:7863864@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270207T110000
+DTEND;TZID=America/New_York:20270207T130000
+SUMMARY:Dumont High School at TBD (Varsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2595:7863870@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270221T110000
+DTEND;TZID=America/New_York:20270221T130000
+SUMMARY:Dumont High School at TBD (Varsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Away - 11:00 AM
 END:VEVENT
 END:VCALENDAR
