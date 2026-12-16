@@ -545,15 +545,6 @@ SUMMARY:Fair Lawn High School vs Ridgewood High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2613:7507171@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260914T161500
-DTEND;TZID=America/New_York:20260914T181500
-SUMMARY:Fair Lawn High School vs Ridgewood High School (Junior Varsity Bo
- ys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2613:7507176@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260914T161500
@@ -588,6 +579,15 @@ DTEND;TZID=America/New_York:20260914T181500
 SUMMARY:Fair Lawn High School at Ridgewood High School (Junior Varsity Gi
  rls Girls Soccer)
 DESCRIPTION:Junior Varsity Girls Girls Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2613:7507171@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260914T161500
+DTEND;TZID=America/New_York:20260914T181500
+SUMMARY:Fair Lawn High School vs Ridgewood High School (Junior Varsity Bo
+ ys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2770:7591460@big-north-conference
@@ -1220,15 +1220,6 @@ SUMMARY:Clifton High School vs Ridgewood High School (Junior Varsity Girl
 DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2574:7507302@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260929T161500
-DTEND;TZID=America/New_York:20260929T181500
-SUMMARY:Clifton High School vs Ridgewood High School (Varsity Girls Girls
-  Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2574:7566044@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260929T161500
@@ -1236,6 +1227,15 @@ DTEND;TZID=America/New_York:20260929T181500
 SUMMARY:Clifton High School at Ridgewood High School (Freshman Boys Boys 
  Soccer)
 DESCRIPTION:Freshman Boys Boys Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2574:7507302@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260929T161500
+DTEND;TZID=America/New_York:20260929T181500
+SUMMARY:Clifton High School vs Ridgewood High School (Varsity Girls Girls
+  Soccer)
+DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2771:7508053@big-north-conference
@@ -3519,7 +3519,7 @@ SUMMARY:Hackensack High School at Ridgewood High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2633:7525318@big-north-conference
+UID:ds:2633:7802906@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T161500
 DTEND;TZID=America/New_York:20270107T181500
@@ -3645,20 +3645,20 @@ SUMMARY:Paramus High School at Ridgewood High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 9:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7847902@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270109T213000
-DTEND;TZID=America/New_York:20270109T233000
-SUMMARY:Ridgewood High School vs TBD (Junior Varsity Boys Boys Ice Hockey)
-DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 9:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2833:7827000@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T213000
 DTEND;TZID=America/New_York:20270109T233000
 SUMMARY:Ridgewood High School vs Lyndhurst High School (Junior Varsity Bo
  ys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 9:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2833:7847902@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T213000
+DTEND;TZID=America/New_York:20270109T233000
+SUMMARY:Ridgewood High School vs TBD (Junior Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 9:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -3797,7 +3797,7 @@ SUMMARY:Northern Highlands Regional High School at Ridgewood High School
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7449446@big-north-conference
+UID:ds:2770:7803232@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T193000
@@ -4316,7 +4316,7 @@ SUMMARY:Ridgewood High School vs Tenafly High School (Boys (9) Basketball)
 DESCRIPTION:Boys (9) Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2890:7525326@big-north-conference
+UID:ds:2890:7803823@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T161500
 DTEND;TZID=America/New_York:20270121T181500
@@ -4424,15 +4424,6 @@ SUMMARY:Ridgewood High School vs Wayne Hockey (Varsity Boys Boys Ice Hock
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2925:7804013@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-SUMMARY:Wayne Hills High School at Ridgewood High School (Varsity Boys Bo
- ys Ice Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Away
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2925:7651618@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270124
@@ -4443,6 +4434,15 @@ DESCRIPTION:Varsity Boys Boys Ice Hockey - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2925:7804012@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Wayne Hills High School at Ridgewood High School (Varsity Boys Bo
+ ys Ice Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2925:7804013@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
