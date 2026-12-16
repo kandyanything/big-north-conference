@@ -24,6 +24,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ds:2832:7863279@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T170000
+DTEND;TZID=America/New_York:20270114T190000
+SUMMARY:Ridgefield Park High School vs Weehawken High School (Middle Scho
+ ol Girls Girls Basketball)
+DESCRIPTION:Middle School Girls Girls Basketball - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2832:7788861@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T170000
@@ -31,6 +40,15 @@ DTEND;TZID=America/New_York:20270120T190000
 SUMMARY:Ridgefield Park High School at Dwight-Englewood School (Middle Sc
  hool Girls Girls Basketball)
 DESCRIPTION:Middle School Girls Girls Basketball - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2832:7788996@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270122T160000
+DTEND;TZID=America/New_York:20270122T180000
+SUMMARY:Ridgefield Park High School vs Bogota High School (Middle School 
+ Girls Girls Basketball)
+DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2832:7771760@big-north-conference
@@ -42,7 +60,7 @@ SUMMARY:Ridgefield Park High School vs Bogota High School (Middle School
 DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2832:7789212@big-north-conference
+UID:ds:2832:7543799@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T040000
 DTEND;TZID=America/New_York:20270127T060000
@@ -51,7 +69,16 @@ SUMMARY:Ridgefield Park High School vs Leonia High School (Middle School
 DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2832:7759564@big-north-conference
+UID:ds:2832:7789212@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270127T160000
+DTEND;TZID=America/New_York:20270127T180000
+SUMMARY:Ridgefield Park High School vs Leonia High School (Middle School 
+ Girls Girls Basketball)
+DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2832:7789326@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T160000
 DTEND;TZID=America/New_York:20270129T180000
@@ -67,6 +94,24 @@ DTEND;TZID=America/New_York:20270201T181500
 SUMMARY:Bergenfield High School vs Ridgefield Park High School (Middle Sc
  hool Girls Girls Basketball)
 DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2832:7863268@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270203T160000
+DTEND;TZID=America/New_York:20270203T180000
+SUMMARY:Ridgefield Park High School vs Teaneck High School (Middle School
+  Girls Girls Basketball)
+DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2832:7863269@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270205T170000
+DTEND;TZID=America/New_York:20270205T190000
+SUMMARY:Ridgefield Park High School at Teaneck High School (Middle School
+  Girls Girls Basketball)
+DESCRIPTION:Middle School Girls Girls Basketball - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2832:7765464@big-north-conference
