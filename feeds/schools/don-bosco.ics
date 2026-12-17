@@ -619,15 +619,6 @@ SUMMARY:Don Bosco Prep vs Northern Highlands Regional High School (Freshm
 DESCRIPTION:Freshman Boys Boys Soccer - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2592:7702888@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261026T160000
-DTEND;TZID=America/New_York:20261026T180000
-SUMMARY:Don Bosco Prep vs Saint Joseph Regional High School (Junior Varsi
- ty Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2592:7578513@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261026T160000
@@ -635,6 +626,15 @@ DTEND;TZID=America/New_York:20261026T180000
 SUMMARY:Don Bosco Prep at Saint Joseph Regional High School (Varsity Boys
   Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2592:7702888@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261026T160000
+DTEND;TZID=America/New_York:20261026T180000
+SUMMARY:Don Bosco Prep vs Saint Joseph Regional High School (Junior Varsi
+ ty Boys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2592:7595465@big-north-conference
@@ -1331,7 +1331,7 @@ SUMMARY:Don Bosco Prep at Saint Joseph Regional High School (Junior Varsi
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2592:7802995@big-north-conference
+UID:ds:2592:7703262@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T210000
@@ -1340,7 +1340,7 @@ SUMMARY:Don Bosco Prep at Saint Joseph Regional High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2592:7770730@big-north-conference
+UID:ds:2592:7802998@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T103300
 DTEND;TZID=America/New_York:20270108T123300
@@ -1649,7 +1649,7 @@ SUMMARY:Don Bosco Prep vs Gloucester Catholic High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2592:7720896@big-north-conference
+UID:ds:2592:7803879@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T173000
 DTEND;TZID=America/New_York:20270121T193000
@@ -1720,7 +1720,7 @@ SUMMARY:Don Bosco Prep at Ramapo High School (Varsity Boys Boys Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2592:7804089@big-north-conference
+UID:ds:2592:7659469@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T161500
 DTEND;TZID=America/New_York:20270126T181500
@@ -1747,7 +1747,7 @@ SUMMARY:Bergen Catholic High School vs Don Bosco Prep (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7804161@big-north-conference
+UID:ds:2533:7752824@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T153000
 DTEND;TZID=America/New_York:20270127T173000
@@ -1790,7 +1790,7 @@ SUMMARY:Don Bosco Prep vs TBD (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2592:7804261@big-north-conference
+UID:ds:2592:7707603@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T190000
 DTEND;TZID=America/New_York:20270128T210000
@@ -1798,7 +1798,7 @@ SUMMARY:Don Bosco Prep vs TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2592:7724366@big-north-conference
+UID:ds:2592:7804263@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T151500
 DTEND;TZID=America/New_York:20270129T171500
@@ -1815,7 +1815,7 @@ SUMMARY:Don Bosco Prep vs Teaneck High School (Varsity Boys Boys Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2592:7770752@big-north-conference
+UID:ds:2592:7804304@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T191000
 DTEND;TZID=America/New_York:20270129T211000
@@ -2285,18 +2285,18 @@ UID:ds:2592:7643685@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270420T163000
 DTEND;TZID=America/New_York:20270420T183000
-SUMMARY:Don Bosco Prep at Mountain Lakes High School (Varsity Boys Boys L
+SUMMARY:Don Bosco Prep vs Mountain Lakes High School (Varsity Boys Boys L
  acrosse)
-DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:30 PM
+DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2592:7643701@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270420T180000
 DTEND;TZID=America/New_York:20270420T200000
-SUMMARY:Don Bosco Prep at Mountain Lakes High School (Junior Varsity Boys
+SUMMARY:Don Bosco Prep vs Mountain Lakes High School (Junior Varsity Boys
   Boys Lacrosse)
-DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:32754:7731207@big-north-conference
