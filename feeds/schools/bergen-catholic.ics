@@ -212,6 +212,15 @@ SUMMARY:Bergen Catholic High School vs Lenape High School (Freshman Boys
 DESCRIPTION:Freshman Boys Boys Soccer - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2533:7385352@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260908T161500
+DTEND;TZID=America/New_York:20260908T181500
+SUMMARY:Bergen Catholic High School at Ridgewood High School (Varsity Boy
+ s Boys Soccer)
+DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2533:7469589@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T161500
@@ -228,15 +237,6 @@ DTEND;TZID=America/New_York:20260908T181500
 SUMMARY:Bergen Catholic High School at Ridgewood High School (Freshman Bo
  ys Boys Soccer)
 DESCRIPTION:Freshman Boys Boys Soccer - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2533:7385352@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260908T161500
-DTEND;TZID=America/New_York:20260908T181500
-SUMMARY:Bergen Catholic High School at Ridgewood High School (Varsity Boy
- s Boys Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2533:7469591@big-north-conference
@@ -590,15 +590,6 @@ SUMMARY:Bergen Catholic High School vs TBD (Varsity Boys Boys Cross Count
 DESCRIPTION:Varsity Boys Boys Cross Country - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7469616@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261008T160000
-DTEND;TZID=America/New_York:20261008T180000
-SUMMARY:Bergen Catholic High School at DePaul Catholic High School (Junio
- r Varsity Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2533:7469881@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261008T160000
@@ -606,6 +597,15 @@ DTEND;TZID=America/New_York:20261008T180000
 SUMMARY:Bergen Catholic High School vs DePaul Catholic High School (Fresh
  man Boys Boys Soccer)
 DESCRIPTION:Freshman Boys Boys Soccer - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2533:7469616@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261008T160000
+DTEND;TZID=America/New_York:20261008T180000
+SUMMARY:Bergen Catholic High School at DePaul Catholic High School (Junio
+ r Varsity Boys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2533:7513389@big-north-conference
@@ -1882,7 +1882,7 @@ SUMMARY:Bergen Catholic High School vs DePaul Catholic High School (Fresh
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2585:7673846@big-north-conference
+UID:ds:2585:7802884@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T180000
@@ -1936,7 +1936,7 @@ SUMMARY:Bergen Catholic High School at Westfield High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7803135@big-north-conference
+UID:ds:2533:7673851@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T160000
 DTEND;TZID=America/New_York:20270111T180000
@@ -1953,7 +1953,7 @@ SUMMARY:Bergen Catholic High School vs TBD (Varsity Boys Boys Skiing)
 DESCRIPTION:Varsity Boys Boys Skiing - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7673789@big-north-conference
+UID:ds:2533:7803165@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T173000
 DTEND;TZID=America/New_York:20270111T193000
@@ -2007,7 +2007,7 @@ SUMMARY:Cliffside Park High School at Bergen Catholic High School (Varsit
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7667894@big-north-conference
+UID:ds:2533:7803223@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T163000
 DTEND;TZID=America/New_York:20270112T183000
@@ -2025,7 +2025,7 @@ SUMMARY:Bergen Catholic High School at Don Bosco Prep (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7673559@big-north-conference
+UID:ds:2533:7799963@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T171500
 DTEND;TZID=America/New_York:20270113T191500
@@ -2052,7 +2052,7 @@ SUMMARY:Bergen Catholic High School at Ridgewood High School (Freshman Bo
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7525321@big-north-conference
+UID:ds:2833:7803361@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T161500
 DTEND;TZID=America/New_York:20270114T181500
@@ -2088,7 +2088,7 @@ SUMMARY:Bergen Catholic High School at Paramus High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2788:7803449@big-north-conference
+UID:ds:2788:7703228@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T194500
 DTEND;TZID=America/New_York:20270114T214500
@@ -2400,7 +2400,7 @@ SUMMARY:Bergen Catholic High School at Gloucester Catholic High School (V
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 3:05 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7804029@big-north-conference
+UID:ds:2533:7673866@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T160000
 DTEND;TZID=America/New_York:20270125T180000
@@ -2417,7 +2417,7 @@ SUMMARY:Bergen Catholic High School vs TBD (Varsity Boys Boys Skiing)
 DESCRIPTION:Varsity Boys Boys Skiing - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7804035@big-north-conference
+UID:ds:2533:7673792@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T173000
 DTEND;TZID=America/New_York:20270125T193000
@@ -2444,16 +2444,7 @@ SUMMARY:Bergen Catholic High School at Gloucester Catholic High School (V
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7804059@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T160000
-DTEND;TZID=America/New_York:20270126T180000
-SUMMARY:Bergen Catholic High School at Teaneck High School (Freshman Boys
-  Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2533:7804058@big-north-conference
+UID:ds:2533:7673562@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T160000
 DTEND;TZID=America/New_York:20270126T180000
@@ -2462,7 +2453,16 @@ SUMMARY:Bergen Catholic High School vs Saint Peters Prep (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7673793@big-north-conference
+UID:ds:2533:7673871@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270126T160000
+DTEND;TZID=America/New_York:20270126T180000
+SUMMARY:Bergen Catholic High School at Teaneck High School (Freshman Boys
+  Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2533:7804128@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
@@ -2471,7 +2471,7 @@ SUMMARY:Bergen Catholic High School at Teaneck High School (Junior Varsit
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7670168@big-north-conference
+UID:ds:2533:7804160@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T153000
 DTEND;TZID=America/New_York:20270127T173000
@@ -2480,7 +2480,7 @@ SUMMARY:Bergen Catholic High School vs Don Bosco Prep (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7752824@big-north-conference
+UID:ds:2533:7804161@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T153000
 DTEND;TZID=America/New_York:20270127T173000
@@ -2489,7 +2489,7 @@ SUMMARY:Bergen Catholic High School vs Don Bosco Prep (Junior Varsity Boy
 DESCRIPTION:Junior Varsity Boys Boys Bowling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2533:7674077@big-north-conference
+UID:ds:2533:7804217@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T190000
 DTEND;TZID=America/New_York:20270127T210000
