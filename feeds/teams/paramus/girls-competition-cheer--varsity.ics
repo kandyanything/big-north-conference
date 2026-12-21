@@ -24,6 +24,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ds:2834:7842086@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T180000
+DTEND;TZID=America/New_York:20270111T200000
+SUMMARY:River Dell Regional High School vs Paramus High School (Varsity G
+ irls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2772:7842092@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270125T180000
+DTEND;TZID=America/New_York:20270125T200000
+SUMMARY:Northern Valley Regional HS - Old Tappan vs Paramus High School (
+ Varsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2770:7759952@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270201T180000
@@ -31,5 +49,14 @@ DTEND;TZID=America/New_York:20270201T200000
 SUMMARY:Northern Highlands Regional High School at Paramus High School (V
  arsity Girls Girls Competition Cheer)
 DESCRIPTION:Varsity Girls Girls Competition Cheer - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7804420@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T183000
+DTEND;TZID=America/New_York:20270201T203000
+SUMMARY:Northern Highlands Regional High School at Paramus High School (V
+ arsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Away - 6:30 PM
 END:VEVENT
 END:VCALENDAR
