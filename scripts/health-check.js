@@ -83,7 +83,8 @@ async function readSite(site) {
 
         out.games = (idx.counts && (idx.counts.deduped ?? idx.counts.games))
             ?? (full && full.games ? full.games.length : null);
-        out.generated = idx.generated || (full && full.generated) || null;
+        // NJIC's index says when the schools were last read; prefer that.
+        out.generated = idx.asOf || idx.generated || (full && full.generated) || null;
         out.coverage = idx.coverage || null;
 
         if (full) {
@@ -93,6 +94,16 @@ async function readSite(site) {
             const failed = sources.filter(s => !s.ok);
             failed.forEach(s => out.problems.push(`source returned nothing: **${s.school}** [${s.source}]${s.error ? ` — ${s.error}` : ''}`));
             out.thin = thinSchools(full);
+
+            // The builds publish several times a day even when DigitalSports is
+            // refusing us, from the games read last. "generated" cannot show
+            // that, so look at when each school was really read.
+            const ds = sources.filter(x => x.asOf !== undefined);
+            const old = ds.filter(x => (Date.now() - (Date.parse(x.asOf) || 0)) / 864e5 > STALE_DAYS);
+            if (ds.length && old.length > ds.length * 0.1) {
+                const since = old.map(x => x.asOf).sort()[0];
+                out.problems.push(`**DigitalSports not readable** — ${old.length} of ${ds.length} schools are showing games last read ${since ? String(since).slice(0, 10) : 'never'}`);
+            }
         } else if (out.coverage) {
             out.sourcesOk = out.coverage.schoolsFetched;
             out.sourcesTotal = out.coverage.schoolsInConference;
