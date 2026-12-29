@@ -58,10 +58,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:2788:7697293@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
+DTSTART;TZID=America/New_York:20270106T160000
+DTEND;TZID=America/New_York:20270106T180000
 SUMMARY:Paramus High School at TBA NJ (Varsity Coed Coed Indoor Track)
-DESCRIPTION:Varsity Coed Coed Indoor Track - Away
+DESCRIPTION:Varsity Coed Coed Indoor Track - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2788:7802828@big-north-conference
@@ -70,6 +70,14 @@ DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Paramus High School at TBA NJ (Varsity Coed Coed Indoor Track)
 DESCRIPTION:Varsity Coed Coed Indoor Track - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2788:7873767@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T120000
+SUMMARY:Paramus High School vs TBA NJ (Varsity Coed Coed Indoor Track)
+DESCRIPTION:Varsity Coed Coed Indoor Track - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2788:7697296@big-north-conference

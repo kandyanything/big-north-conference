@@ -116,11 +116,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:2533:7749647@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
+DTSTART;TZID=America/New_York:20261230T151500
+DTEND;TZID=America/New_York:20261230T171500
 SUMMARY:Bergen Catholic High School at DeMatha Catholic High School (Vars
  ity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2533:7802630@big-north-conference

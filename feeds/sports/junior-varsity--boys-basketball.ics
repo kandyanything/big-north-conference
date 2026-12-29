@@ -302,7 +302,7 @@ SUMMARY:Northern Valley Regional HS - Demarest vs Nutley High School (Jun
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7651306@big-north-conference
+UID:ds:32754:7801750@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T163000
 DTEND;TZID=America/New_York:20261209T183000
@@ -608,7 +608,7 @@ SUMMARY:Eastside High School vs Bogota High School (Junior Varsity Boys B
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2772:7759221@big-north-conference
+UID:ds:2772:7801959@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T160000
 DTEND;TZID=America/New_York:20261214T180000
@@ -635,7 +635,7 @@ SUMMARY:Indian Hills High School at Pascack Valley High School (Junior Va
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2788:7449294@big-north-conference
+UID:ds:2788:7801963@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T161500
 DTEND;TZID=America/New_York:20261214T181500
@@ -905,7 +905,7 @@ SUMMARY:Ramapo High School vs Northern Valley Regional High (Junior Varsi
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2832:7802161@big-north-conference
+UID:ds:2832:7479496@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T193000
@@ -1364,6 +1364,15 @@ SUMMARY:Don Bosco Prep vs Passaic County Technical Institute (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2597:7874101@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261226T123000
+DTEND;TZID=America/New_York:20261226T143000
+SUMMARY:Dwight Morrow High School vs Hackensack High School (Junior Varsi
+ ty Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 12:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2796:7866136@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261226T123000
@@ -1380,6 +1389,15 @@ DTEND;TZID=America/New_York:20261226T153000
 SUMMARY:Bergen Catholic High School at Saint Peters Prep (Junior Varsity 
  Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 1:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2676:7874086@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261226T174500
+DTEND;TZID=America/New_York:20261226T194500
+SUMMARY:John F. Kennedy High School at Ramapo High School (Junior Varsity
+  Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2633:7849506@big-north-conference
@@ -1438,11 +1456,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:2533:7673782@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T140000
 SUMMARY:Bergen Catholic High School vs TBD (Junior Varsity Boys Boys Bask
  etball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Home
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2595:7822580@big-north-conference
@@ -1454,7 +1472,25 @@ SUMMARY:Dumont High School vs Glen Rock High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2795:7869052@big-north-conference
+UID:ds:2595:7874421@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T110000
+SUMMARY:Dumont High School at Northern Valley Regional High (Junior Varsi
+ ty Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2771:7874421@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T110000
+SUMMARY:Northern Valley Regional HS - Demarest vs Dumont High School (Jun
+ ior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2795:7866553@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T110000
@@ -1490,22 +1526,13 @@ SUMMARY:Northern Valley Regional HS - Demarest vs Mahwah High School (Jun
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2823:7802619@big-north-conference
+UID:ds:2822:7874485@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261229T110000
-DTEND;TZID=America/New_York:20261229T130000
-SUMMARY:Ramsey High School at Ridgewood High School (Junior Varsity Boys 
- Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2795:7866553@big-north-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261229T210000
-DTEND;TZID=America/New_York:20261229T230000
-SUMMARY:Passaic High School at Eastern Christian (Junior Varsity Boys Boy
- s Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 9:00 PM
+DTSTART;TZID=America/New_York:20261229T124500
+DTEND;TZID=America/New_York:20261229T144500
+SUMMARY:Ramapo High School at East Orange Campus High School (Junior Vars
+ ity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 12:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2573:7802635@big-north-conference
@@ -1526,6 +1553,14 @@ SUMMARY:Paramus High School vs Ramsey High School (Junior Varsity Boys Bo
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2822:7874093@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T111500
+DTEND;TZID=America/New_York:20261230T131500
+SUMMARY:Ramapo High School vs TBD (Junior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 11:15 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2832:7761019@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261231T100000
@@ -1542,6 +1577,15 @@ DTEND;TZID=America/New_York:20270102T120000
 SUMMARY:Wayne Hills High School vs Passaic Charter (Junior Varsity Boys B
  oys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2770:7871704@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T103000
+DTEND;TZID=America/New_York:20270102T123000
+SUMMARY:Northern Highlands Regional High School vs Paramus High School (J
+ unior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2533:7749715@big-north-conference
@@ -1715,7 +1759,7 @@ SUMMARY:Teaneck High School at Tenafly High School (Junior Varsity Boys B
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2604:7802804@big-north-conference
+UID:ds:2604:7753986@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T174500
 DTEND;TZID=America/New_York:20270105T194500
@@ -1733,7 +1777,7 @@ SUMMARY:Bergen County Technical High School vs Passaic County Technical I
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2585:7673846@big-north-conference
+UID:ds:2585:7802884@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T180000
@@ -1742,7 +1786,7 @@ SUMMARY:DePaul Catholic High School at Bergen Catholic High School (Junio
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2706:7802895@big-north-conference
+UID:ds:2706:7772337@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T180000
@@ -1850,7 +1894,7 @@ SUMMARY:Lakeland Regional High School at Wayne Hills High School (Junior
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2706:7658328@big-north-conference
+UID:ds:2706:7802956@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T193000
@@ -1895,7 +1939,7 @@ SUMMARY:Paramus High School vs Tenafly High School (Junior Varsity Boys B
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2792:7802940@big-north-conference
+UID:ds:2792:7511527@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T193000
@@ -1949,6 +1993,15 @@ SUMMARY:Clifton High School vs Dumont High School (Junior Varsity Boys Bo
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2796:7873269@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T110000
+SUMMARY:Passaic Valley High School at Lyndhurst High School (Junior Varsi
+ ty Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2823:7463441@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T100000
@@ -1958,7 +2011,7 @@ SUMMARY:Ramsey High School at Wayne Valley High School (Junior Varsity Bo
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:32754:7803070@big-north-conference
+UID:ds:32754:7476260@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T103000
 DTEND;TZID=America/New_York:20270109T123000
@@ -2057,12 +2110,21 @@ SUMMARY:Wayne Hills High School at Bridgewater-Raritan High School (Junio
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2931:7722647@big-north-conference
+UID:ds:2931:7803086@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T113000
 DTEND;TZID=America/New_York:20270109T133000
 SUMMARY:West Milford High School at College Achieve Paterson Charter Scho
  ol (Junior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2939:7873993@big-north-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T113000
+DTEND;TZID=America/New_York:20270109T133000
+SUMMARY:Westwood Regional Senior High School at Toms River High School No
+ rth (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
@@ -2111,7 +2173,7 @@ SUMMARY:Bergenfield High School at Dwight Morrow High School (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2585:7803236@big-north-conference
+UID:ds:2585:7517087@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T193000
@@ -2156,7 +2218,7 @@ SUMMARY:Lakeland Regional High School at West Milford High School (Junior
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2770:7803232@big-north-conference
+UID:ds:2770:7449446@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T193000
@@ -2192,7 +2254,7 @@ SUMMARY:Paramus High School at Northern Valley Regional High (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2792:7682604@big-north-conference
+UID:ds:2792:7803249@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T173000
 DTEND;TZID=America/New_York:20270112T193000
@@ -2264,7 +2326,7 @@ SUMMARY:Bergen Catholic High School at Ridgewood High School (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2534:7546500@big-north-conference
+UID:ds:2534:7803406@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T173000
 DTEND;TZID=America/New_York:20270114T193000
@@ -2372,7 +2434,7 @@ SUMMARY:Paramus High School at Pascack Valley High School (Junior Varsity
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2792:7803395@big-north-conference
+UID:ds:2792:7440810@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T173000
 DTEND;TZID=America/New_York:20270114T193000
@@ -2659,7 +2721,7 @@ SUMMARY:Hackensack High School at John F. Kennedy High School (Junior Var
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2689:7540359@big-north-conference
+UID:ds:2689:7803688@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T173000
 DTEND;TZID=America/New_York:20270119T193000
@@ -2713,7 +2775,7 @@ SUMMARY:Ridgefield Park High School vs Westwood Regional Middle School (J
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2833:7555545@big-north-conference
+UID:ds:2833:7803692@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T173000
 DTEND;TZID=America/New_York:20270119T193000
@@ -2767,7 +2829,7 @@ SUMMARY:Bergen County Technical High School vs Northern Highlands Regiona
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2796:7803777@big-north-conference
+UID:ds:2796:7561818@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T173000
 DTEND;TZID=America/New_York:20270120T193000
@@ -3135,7 +3197,7 @@ SUMMARY:Indian Hills High School vs Westwood Regional Senior High School
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2676:7539129@big-north-conference
+UID:ds:2676:7804117@big-north-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
