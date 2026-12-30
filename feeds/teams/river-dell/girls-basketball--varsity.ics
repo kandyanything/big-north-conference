@@ -125,11 +125,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ds:2834:7868900@big-north-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
+DTSTART;TZID=America/New_York:20261230T133000
+DTEND;TZID=America/New_York:20261230T153000
 SUMMARY:River Dell Regional High School at TBA NJ (Varsity Girls Girls Ba
  sketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2585:7517033@big-north-conference
